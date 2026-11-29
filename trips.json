@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T12:49:40.378Z",
+  "fetchedAt": "2026-11-29T22:23:56.525Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 334,
+  "count": 341,
   "trips": [
     {
       "title": "Sunday Morning by India Point Park: Coffee & Walk 20s and 30s",
@@ -59,7 +59,7 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NIgP2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012K6xFYAS&d=%2Fa%2FVX000003yBwX%2FUZyI8UcB.ulrw6od_JR38wAUB94.hMq3LvUdLId0V28&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Green Lane Park, a 10 ish Mile Hike.",
@@ -103,7 +103,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMLp2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012gDfCYAU&d=%2Fa%2FVX000003ytsj%2FGVzteYG7zilu56DamR9sHS6E_ohszTKBXSDze1aWo_c&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Explore the Tompson Street Reservation in Autumn on the North Shore",
@@ -301,7 +301,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NDGv2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000NZr2bYAD&d=%2Fa%2FUN000006Sz1t%2FvFuZ3baesuaEr0T4czWXqeUSfXOlLkxXZwaQEikghw0&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Backpacking Social & Planning Meeting",
@@ -543,7 +543,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001M7NF2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zvPt0YAE&d=%2Fa%2FVX000003sVGP%2F1KKsLGTdSlXZfreGr5FeqHClrOHd_oDzlI.kv5EmH20&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Fall Tuesday Morning Blue Hills Conditioning Hike Series #11",
@@ -744,6 +744,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Black Mountain from Silvermine - 5.3 miles, 997 ft. elev. (Moderate)",
+      "date": "2026-12-02",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 2, 2026 | 9:45 AM",
+      "dateISO": "2026-12-02T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Miok Lee Salz"
+      ],
+      "location": "Stony Point, NY",
+      "online": false,
+      "distanceMi": 36.9,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNEf2AO",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Washington Crossing PA to Yardley Canal Walk - 8.5 miles-",
       "date": "2026-12-02",
       "time": "10:00 AM",
@@ -939,6 +961,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NLj72AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012ZtPlYAK&d=%2Fa%2FVX000003yg4H%2FY4vxY.2Gvkhn.ZWrryy51.YZCH9iCnLmuon4Irzo7Jo&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Jones Point parking  @ 9 AM  (Vigorous)",
+      "date": "2026-12-04",
+      "time": "9:00 AM",
+      "dateText": "Friday, December 4, 2026 | 9:00 AM",
+      "dateISO": "2026-12-04T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Rolande Hodel"
+      ],
+      "location": "Stony Point, NY",
+      "online": false,
+      "distanceMi": 35.3,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNY12AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012o4egYAA&d=%2Fa%2FVX000003zAS9%2F5ZtHV1EuT_mr20zEF504P7TMbVpBu3eKuYV6fazWDAU&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1162,6 +1206,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Great Manhattan Bridge Walk (Strenuous)",
+      "date": "2026-12-05",
+      "time": "9:00 AM",
+      "dateText": "Saturday, December 5, 2026 | 9:00 AM",
+      "dateISO": "2026-12-05T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Local Walks",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Tom Bergen"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 6,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNZd2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012o4wiYAA&d=%2Fa%2FVX000003zAbp%2FfZ4qUzWg4eg5FVWLncgF4ei9BCpaTTp8xsJd02S96tY&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Sleeping Giant Blue & Yellow Loop (giant master hike #6) - Strenuous",
       "date": "2026-12-05",
       "time": "9:00 AM",
@@ -1382,6 +1448,28 @@
       "openForRegistration": true
     },
     {
+      "title": "An Early Winter Willowdale Walk and Dance with the BCT",
+      "date": "2026-12-05",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 5, 2026 | 10:00 AM",
+      "dateISO": "2026-12-05T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jonathan Unger"
+      ],
+      "location": "Ipswich, MA",
+      "online": false,
+      "distanceMi": 207,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LmNd2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zbBcTYAU&d=%2Fa%2FVX000003rQp3%2FItvt3B..yZ8dOVn1DRIyvn.5ce123YAGGq9OTN9Pd7U&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "2027 Ice Program Information Session and Skills Assessment",
       "date": "2026-12-05",
       "time": "10:00 AM",
@@ -1404,25 +1492,25 @@
       "openForRegistration": true
     },
     {
-      "title": "An Early Winter Willowdale Walk and Dance with the BCT",
+      "title": "Middlesex Fells Hike",
       "date": "2026-12-05",
       "time": "10:00 AM",
-      "dateText": "Saturday, December 5, 2026 | 10:00 AM",
+      "dateText": "Saturday, December 5, 2026",
       "dateISO": "2026-12-05T10:00:00-05:00",
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
       "status": "Published",
       "leaders": [
-        "Jonathan Unger"
+        "Phillip Baraona"
       ],
-      "location": "Ipswich, MA",
+      "location": "Stoneham, MA",
       "online": false,
-      "distanceMi": 207,
+      "distanceMi": 188.4,
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LmNd2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zbBcTYAU&d=%2Fa%2FVX000003rQp3%2FItvt3B..yZ8dOVn1DRIyvn.5ce123YAGGq9OTN9Pd7U&oid=00D50000000cBTwEAM",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNeT2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oTA1YAM&d=%2Fa%2FVX000003zB1d%2FX3AWOd_b3YbK60vuZSVIU5c6P5vPGOvOMsuOB6GN3ms&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1687,6 +1775,28 @@
       "chapterName": "Western Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MSMr2AO",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Boston Christmas Lights Walk: A Holiday Stroll Through the City",
+      "date": "2026-12-06",
+      "time": "3:00 PM",
+      "dateText": "Sunday, December 6, 2026 | 3:00 PM",
+      "dateISO": "2026-12-06T15:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Local Walks",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Carlos Moriella"
+      ],
+      "location": "Boston, MA",
+      "online": false,
+      "distanceMi": 185.6,
+      "chapter": "0015000001Sg066AAB",
+      "chapterName": "Narragansett",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNcr2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oKY9YAM&d=%2Fa%2FVX000003zArx%2FDX_55hxxFunijXzNZC9FM6.UWDMfxHfhgbr4YUmNbUg&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2306,6 +2416,28 @@
       "openForRegistration": true
     },
     {
+      "title": "LET'S HIKE GEORGETOWN-ROWLEY STATE FOREST/ROWLEY MA",
+      "date": "2026-12-11",
+      "time": "10:00 AM",
+      "dateText": "Friday, December 11, 2026 | 10:00 AM",
+      "dateISO": "2026-12-11T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Richard Lombard"
+      ],
+      "location": "Rowley, MA",
+      "online": false,
+      "distanceMi": 315.2,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNMj2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012nLT3YAM&d=%2Fa%2FVX000003z8oX%2FYyCsmM_sL_SP4QuYjKWgcuGnKUoobBFcPdOQrYiHz30&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
       "title": "Blue hills Skyline End to End",
       "date": "2026-12-12",
       "time": "7:00 AM",
@@ -2372,28 +2504,6 @@
       "openForRegistration": true
     },
     {
-      "title": "20s-40s Hybrid Wilderness First Aid (WFA) + CPR Course",
-      "date": "2026-12-12",
-      "time": "9:00 AM",
-      "dateText": "Saturday, December 12, 2026 | 9:00 AM",
-      "dateISO": "2026-12-12T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Meetings",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Carly Hodes"
-      ],
-      "location": "Westford, MA",
-      "online": false,
-      "distanceMi": 181.3,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001K1Qn2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmApXYAU&d=%2Fa%2FVX000003lxkT%2FWDQ4lwmubnkBzQvF0u_5zZOPtZ9O1Wlc3boRy_ocr3c&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "WHP: Middlesex Fells Saturday",
       "date": "2026-12-12",
       "time": "9:00 AM",
@@ -2413,6 +2523,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Lc9l2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zPfGFYA0&d=%2Fa%2FVX000003qxDZ%2FjcI54YjAOITak_qc3UjE57565aFvxXSWqADhAQ8azFg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "20s-40s Hybrid Wilderness First Aid (WFA) + CPR Course",
+      "date": "2026-12-12",
+      "time": "9:00 AM",
+      "dateText": "Saturday, December 12, 2026 | 9:00 AM",
+      "dateISO": "2026-12-12T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Carly Hodes"
+      ],
+      "location": "Westford, MA",
+      "online": false,
+      "distanceMi": 181.3,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001K1Qn2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmApXYAU&d=%2Fa%2FVX000003lxkT%2FWDQ4lwmubnkBzQvF0u_5zZOPtZ9O1Wlc3boRy_ocr3c&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2545,7 +2677,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NJSn2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012LyyqYAC&d=%2Fa%2FVX000003yEw1%2Fa5JNx60dGAav6ozF.LsI4mE1Rod6NeUPslYYvmCkiUk&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "20s and 30s Burrage Pond",
@@ -2897,6 +3029,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N6tl2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011BpvlYAC&d=%2Fa%2FVX000003wLf3%2FNQTXaWFokkhq39CzAEXM7AR.7Ebb0NvJNk8x.FPWV2M&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Hiking with Trailwork in the Blue Hills",
+      "date": "2026-12-14",
+      "time": "10:00 AM",
+      "dateText": "Monday, December 14, 2026 | 10:00 AM",
+      "dateISO": "2026-12-14T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joanne Newton"
+      ],
+      "location": "MA",
+      "online": false,
+      "distanceMi": 180.2,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNUn2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000NZr2bYAD&d=%2Fa%2FUN000006Sz1t%2FvFuZ3baesuaEr0T4czWXqeUSfXOlLkxXZwaQEikghw0&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -6318,7 +6472,7 @@
       "activityType": "Adventure Travel",
       "subType": "Adventure Travel",
       "programType": "Adventure Travel",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Jeanne Blauner"
       ],
@@ -6824,7 +6978,7 @@
       "activityType": "Adventure Travel",
       "subType": "Adventure Travel",
       "programType": "Adventure Travel",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Nancy Tutko"
       ],
