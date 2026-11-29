@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T00:59:06.825Z",
+  "fetchedAt": "2026-11-29T12:49:40.378Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 333,
+  "count": 334,
   "trips": [
     {
       "title": "Sunday Morning by India Point Park: Coffee & Walk 20s and 30s",
@@ -521,7 +521,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001JVdp2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xDHaYYAW&d=%2Fa%2FVX000003kFVN%2FU11pscEUjH.SREOjuPBOT6b19XcZA2309F9E7rDljKI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Fall Tuesday Morning Blue Hills Hike Series #11",
@@ -565,7 +565,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001IYAj2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000wJYXdYAO&d=%2Fa%2FVX000003hKL7%2FbpANYBWAO5pD3qZZyH50qhJdjqrSng2jNsXBNwgQnf8&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Brazil Discovery Tour",
@@ -1434,7 +1434,7 @@
       "activityType": "Backpacking",
       "subType": "Backpacking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Brian Finkle"
       ],
@@ -5251,6 +5251,28 @@
       "chapterName": "Adventure Travel",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX00000101Rl2AI",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000eMnnuYAC&d=%2Fa%2FVX000002hA4b%2FhMoGMmlkhaxmDPjbBM63oMITWZNBGVFlsBYpYzNfV8I&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Day Hiking & Backpacking to Ampersand and the Seward Range of the Adirondacks",
+      "date": "2027-01-31",
+      "time": "5:00 PM",
+      "dateText": "Sunday, January 31, 2027 | 5:00 PM",
+      "dateISO": "2027-01-31T17:00:00-05:00",
+      "activityType": "Backpacking",
+      "subType": "Backpacking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Robert J Coia"
+      ],
+      "location": "Tupper Lake, NY",
+      "online": false,
+      "distanceMi": 239.7,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNJV2A4",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012n1kXYAQ&d=%2Fa%2FVX000003z8TZ%2FriU_5ZjHJL5P1cr9VmI_6CW4wTCpq8ptT7lH5gJtzgY&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
