@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T05:21:45.346Z",
+  "fetchedAt": "2026-11-30T20:40:08.647Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 336,
+  "count": 342,
   "trips": [
     {
       "title": "Paddling Committee Chair- Southeastern Mass Chapter",
@@ -312,7 +312,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Janet Harris"
       ],
@@ -722,6 +722,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Osbornedale State Park, Derby, CT   MODERATE",
+      "date": "2026-12-03",
+      "time": "10:00 AM",
+      "dateText": "Thursday, December 3, 2026 | 10:00 AM",
+      "dateISO": "2026-12-03T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bill McCarthy"
+      ],
+      "location": "Derby, CT",
+      "online": false,
+      "distanceMi": 60.1,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NOPF2A4",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Thursday Morning Hike at Borderland State Park Hike",
       "date": "2026-12-03",
       "time": "10:00 AM",
@@ -994,7 +1016,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Walter Lazarz, Sr."
       ],
@@ -1140,6 +1162,28 @@
       "openForRegistration": true
     },
     {
+      "title": "20s & 30s Narragansett Trail - Long Pond Hike",
+      "date": "2026-12-05",
+      "time": "9:30 AM",
+      "dateText": "Saturday, December 5, 2026 | 9:30 AM",
+      "dateISO": "2026-12-05T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jared Mitchell"
+      ],
+      "location": "Hopkinton, RI",
+      "online": false,
+      "distanceMi": 125.7,
+      "chapter": "0015000001Sg066AAB",
+      "chapterName": "Narragansett",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNub2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012odZMYAY&d=%2Fa%2FVX000003zBcj%2Fj3MIdsWoDvTf2n3v4fwWJTchuhGyzjWLlCJMs5thZhg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Cape Hikes - Upper Coonamesset, East Falmouth",
       "date": "2026-12-05",
       "time": "9:45 AM",
@@ -1228,28 +1272,6 @@
       "openForRegistration": true
     },
     {
-      "title": "20s & 30s Fairy, Dam, Waterfalls, River Ridge, and Beaver Trail Loop",
-      "date": "2026-12-05",
-      "time": "10:00 AM",
-      "dateText": "Saturday, December 5, 2026 | 10:00 AM",
-      "dateISO": "2026-12-05T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Lee Thao"
-      ],
-      "location": "North Franklin, CT",
-      "online": false,
-      "distanceMi": 114,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NLrB2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012ahUfYAI&d=%2Fa%2FVX000003yihB%2Fri4xAhf3SYRHy6OCDOC9NgA5XvXRMhxtvrJB.DnX9EQ&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Bike, Madison Shore to Woods",
       "date": "2026-12-05",
       "time": "10:00 AM",
@@ -1269,6 +1291,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNo92AG",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "20s & 30s Fairy, Dam, Waterfalls, River Ridge, and Beaver Trail Loop",
+      "date": "2026-12-05",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 5, 2026 | 10:00 AM",
+      "dateISO": "2026-12-05T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Lee Thao"
+      ],
+      "location": "North Franklin, CT",
+      "online": false,
+      "distanceMi": 114,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NLrB2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012ahUfYAI&d=%2Fa%2FVX000003yihB%2Fri4xAhf3SYRHy6OCDOC9NgA5XvXRMhxtvrJB.DnX9EQ&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1448,6 +1492,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Horrified!: 20’s & 30’s Board Game Night",
+      "date": "2026-12-05",
+      "time": "5:00 PM",
+      "dateText": "Saturday, December 5, 2026 | 5:00 PM",
+      "dateISO": "2026-12-05T17:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Local Socials",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Michael Morin"
+      ],
+      "location": "Northborough, MA",
+      "online": false,
+      "distanceMi": 161.7,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NN3N2AW",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "WHP: Blue Hills Sunday",
       "date": "2026-12-06",
       "time": "All Day",
@@ -1468,6 +1534,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001M7dN2AS",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": false
+    },
+    {
+      "title": "BIRD WATCHING ON GOVERNORS ISLAND",
+      "date": "2026-12-06",
+      "time": "8:00 AM",
+      "dateText": "Sunday, December 6, 2026 | 8:00 AM",
+      "dateISO": "2026-12-06T08:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Local Walks",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Richard Perez"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 5.8,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNwD2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012p8JeYAI&d=%2Fa%2FVX000003zC2X%2F2ytEnkcGCKrniXtEDozvmA0PxnFyAIOabIps3_DhEvg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
     },
     {
       "title": "Catskills Weekend Backcountry Ski Touring - 12/6/26",
@@ -1500,7 +1588,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Barbara Lightizer"
       ],
@@ -1940,7 +2028,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Kenneth Machado"
       ],
@@ -2196,6 +2284,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Hike Wadsworth Falls",
+      "date": "2026-12-10",
+      "time": "10:00 AM",
+      "dateText": "Thursday, December 10, 2026 | 10:00 AM",
+      "dateISO": "2026-12-10T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Ken Evitts"
+      ],
+      "location": "Middletown, CT",
+      "online": false,
+      "distanceMi": 85.8,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NOU52AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000glFg9YAE&d=%2Fa%2FUN000009UEjV%2FO6YV4tgSH3pAZp4XIFEwd9gZti5ckLOJS5wnMFnLExA&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "🎄🍻 A Little Christmas Cheer & Secret Santa Exchange! 🎁",
       "date": "2026-12-10",
       "time": "6:00 PM",
@@ -2248,7 +2358,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Amy Kelliher"
       ],
@@ -2303,7 +2413,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNMj2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012nLT3YAM&d=%2Fa%2FVX000003z8oX%2FYyCsmM_sL_SP4QuYjKWgcuGnKUoobBFcPdOQrYiHz30&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Blue hills Skyline End to End",
@@ -2325,7 +2435,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MIQj2AO",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "[BCMC] Rock/Ice Climbing Self-Rescue Fundamentals",
@@ -3337,6 +3447,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NBIL2A4",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Westwoods – Guilford Land Trust",
+      "date": "2026-12-17",
+      "time": "9:00 AM",
+      "dateText": "Thursday, December 17, 2026 | 9:00 AM",
+      "dateISO": "2026-12-17T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Dennis Jakiela"
+      ],
+      "location": "Guilford, CT",
+      "online": false,
+      "distanceMi": 75.6,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNjJ2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oqkwYAA&d=%2Fa%2FVX000003zBT3%2FF3pClKYrT.CxedAR8FXouZzlycco6K1OGlv3DkekR2E&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
