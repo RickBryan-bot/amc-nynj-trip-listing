@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T10:03:54.174Z",
+  "fetchedAt": "2026-12-04T20:08:21.674Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 348,
+  "count": 351,
   "trips": [
     {
       "title": "December Early Morning Fitness Hike",
@@ -125,7 +125,7 @@
       "chapterName": "New Hampshire",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Mcqr2AC",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "(20s/30s) Holiday Candlelight Walk in Guilford",
@@ -224,7 +224,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Rosa Zhang"
       ],
@@ -268,7 +268,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Staff Activities",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Mari Ishihara"
       ],
@@ -576,7 +576,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Michael April"
       ],
@@ -590,26 +590,26 @@
       "openForRegistration": true
     },
     {
-      "title": "An Early Winter Willowdale Walk and Dance with the BCT",
+      "title": "Middlesex Fells Hike",
       "date": "2026-12-05",
       "time": "10:00 AM",
-      "dateText": "Saturday, December 5, 2026 | 10:00 AM",
+      "dateText": "Saturday, December 5, 2026",
       "dateISO": "2026-12-05T10:00:00-05:00",
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
-        "Jonathan Unger"
+        "Phillip Baraona"
       ],
-      "location": "Ipswich, MA",
+      "location": "Stoneham, MA",
       "online": false,
-      "distanceMi": 207,
+      "distanceMi": 188.4,
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LmNd2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zbBcTYAU&d=%2Fa%2FVX000003rQp3%2FItvt3B..yZ8dOVn1DRIyvn.5ce123YAGGq9OTN9Pd7U&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNeT2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oTA1YAM&d=%2Fa%2FVX000003zB1d%2FX3AWOd_b3YbK60vuZSVIU5c6P5vPGOvOMsuOB6GN3ms&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
     },
     {
       "title": "2027 Ice Program Information Session and Skills Assessment",
@@ -634,26 +634,26 @@
       "openForRegistration": true
     },
     {
-      "title": "Middlesex Fells Hike",
+      "title": "An Early Winter Willowdale Walk and Dance with the BCT",
       "date": "2026-12-05",
       "time": "10:00 AM",
-      "dateText": "Saturday, December 5, 2026",
+      "dateText": "Saturday, December 5, 2026 | 10:00 AM",
       "dateISO": "2026-12-05T10:00:00-05:00",
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
-        "Phillip Baraona"
+        "Jonathan Unger"
       ],
-      "location": "Stoneham, MA",
+      "location": "Ipswich, MA",
       "online": false,
-      "distanceMi": 188.4,
+      "distanceMi": 207,
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNeT2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oTA1YAM&d=%2Fa%2FVX000003zB1d%2FX3AWOd_b3YbK60vuZSVIU5c6P5vPGOvOMsuOB6GN3ms&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LmNd2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zbBcTYAU&d=%2Fa%2FVX000003rQp3%2FItvt3B..yZ8dOVn1DRIyvn.5ce123YAGGq9OTN9Pd7U&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Backpacking: Appalachian Trail near Front Royal, VA — 8.4 Miles",
@@ -774,7 +774,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Pablo Trigo Mourino"
       ],
@@ -895,7 +895,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMP32AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012gTK5YAM&d=%2Fa%2FVX000003yuGv%2FJB6xOC4Qv6w1Xo017AuhcgNJwrzOcg7XKofXYERs5oQ&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "French Creek Sunday Morning 10 at 10 Hike",
@@ -1360,28 +1360,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Fall Tuesday Morning Blue Hills Conditioning Hike #12",
-      "date": "2026-12-08",
-      "time": "10:00 AM",
-      "dateText": "Tuesday, December 8, 2026 | 10:00 AM",
-      "dateISO": "2026-12-08T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Full",
-      "leaders": [
-        "Kenneth Machado"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.7,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001M5q52AC",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
       "title": "THE PROGRESSIVE HIKING SERIES – HIKE #12",
       "date": "2026-12-08",
       "time": "10:00 AM",
@@ -1401,6 +1379,28 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001JhLd2AK",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xPGsUYAW&d=%2Fa%2FVX000003kslF%2FXlDPCdgdH2JIHMdLsjegnOJrJe6.3mdQvdHRoqNTRS0&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Fall Tuesday Morning Blue Hills Conditioning Hike #12",
+      "date": "2026-12-08",
+      "time": "10:00 AM",
+      "dateText": "Tuesday, December 8, 2026 | 10:00 AM",
+      "dateISO": "2026-12-08T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Full",
+      "leaders": [
+        "Kenneth Machado"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.7,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001M5q52AC",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -1786,7 +1786,7 @@
       "activityType": "Skiing",
       "subType": "Backcountry",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Gregory Maslowe"
       ],
@@ -1797,28 +1797,6 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001KulR2AS",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000ziqfhYAA&d=%2Fa%2FVX000003rrdx%2FGkQrbB_VNM8ptxraPKXqvOXqZwe1hUGLwlJKUz4Y.Zs&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Leominster State Forest Hike--Rolling Hills on a Friday",
-      "date": "2026-12-11",
-      "time": "8:30 AM",
-      "dateText": "Friday, December 11, 2026 | 8:30 AM",
-      "dateISO": "2026-12-11T08:30:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Waitlist",
-      "leaders": [
-        "Amy Kelliher"
-      ],
-      "location": "Westminster, MA",
-      "online": false,
-      "distanceMi": 163.6,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N7mb2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011NaWPYA0&d=%2Fa%2FVX000003wh1F%2FAl935SPIGlc7UUWZn3vmiQXH0FgQMzAM0pT64fXJxjw&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1852,7 +1830,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Richard Lombard"
       ],
@@ -1998,28 +1976,6 @@
       "openForRegistration": true
     },
     {
-      "title": "20s-40s Hybrid Wilderness First Aid (WFA) + CPR Course",
-      "date": "2026-12-12",
-      "time": "9:00 AM",
-      "dateText": "Saturday, December 12, 2026 | 9:00 AM",
-      "dateISO": "2026-12-12T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Meetings",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Carly Hodes"
-      ],
-      "location": "Westford, MA",
-      "online": false,
-      "distanceMi": 181.3,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001K1Qn2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmApXYAU&d=%2Fa%2FVX000003lxkT%2FWDQ4lwmubnkBzQvF0u_5zZOPtZ9O1Wlc3boRy_ocr3c&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "WHP: Middlesex Fells Saturday",
       "date": "2026-12-12",
       "time": "9:00 AM",
@@ -2039,6 +1995,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Lc9l2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zPfGFYA0&d=%2Fa%2FVX000003qxDZ%2FjcI54YjAOITak_qc3UjE57565aFvxXSWqADhAQ8azFg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "20s-40s Hybrid Wilderness First Aid (WFA) + CPR Course",
+      "date": "2026-12-12",
+      "time": "9:00 AM",
+      "dateText": "Saturday, December 12, 2026 | 9:00 AM",
+      "dateISO": "2026-12-12T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Carly Hodes"
+      ],
+      "location": "Westford, MA",
+      "online": false,
+      "distanceMi": 181.3,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001K1Qn2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmApXYAU&d=%2Fa%2FVX000003lxkT%2FWDQ4lwmubnkBzQvF0u_5zZOPtZ9O1Wlc3boRy_ocr3c&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3601,7 +3579,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N9zh2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011PhQVYA0&d=%2Fa%2FVX000003wjsf%2FsW7BALm6i.1tP.WOCMNPQrVw7tJoagXJUOBsNGpOMgk&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Catskills Backcountry Ski Touring - 12/20/26",
@@ -4858,6 +4836,28 @@
       "openForRegistration": false
     },
     {
+      "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #4",
+      "date": "2027-01-12",
+      "time": "9:45 AM",
+      "dateText": "Tuesday, January 12, 2027 | 9:45 AM",
+      "dateISO": "2027-01-12T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Diane Simms"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.7,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRbd2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013BkmrYAC&d=%2Fa%2FVX000003zrNR%2F3vEGyG0s2zwhA2gIZWQuaX8GqTEWE9VH.ykHlhN4w3o&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
       "title": "Social Event at Indoor climbing gym - Hoboken",
       "date": "2027-01-12",
       "time": "7:00 PM",
@@ -4943,6 +4943,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Mhtl2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000ZxysAYAR&d=%2Fa%2FUN000008lOgb%2FLotOhVZhvXXB44GvwSA6kB8WzQQUynPrr5y8NPW6FnU&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "AMC Boston 20s and 30s - Weekend Trip to Orford",
+      "date": "2027-01-15",
+      "time": "5:00 PM",
+      "dateText": "Friday, January 15, 2027 | 5:00 PM",
+      "dateISO": "2027-01-15T17:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Alpine/Lift Service",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "August Orlow"
+      ],
+      "location": "Orford, QC",
+      "online": false,
+      "distanceMi": 332.1,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NOVh2AO",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -5230,6 +5252,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Max72AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010Z1x1YAC&d=%2Fa%2FVX000003uPoP%2FWsIzgd1AD0m_n_aKxO7LTFUa5PqQl51LJM91OaP9eqQ&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #6",
+      "date": "2027-01-26",
+      "time": "9:45 AM",
+      "dateText": "Tuesday, January 26, 2027 | 9:45 AM",
+      "dateISO": "2027-01-26T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Diane Simms"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.7,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRdF2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013BkmrYAC&d=%2Fa%2FVX000003zrNR%2F3vEGyG0s2zwhA2gIZWQuaX8GqTEWE9VH.ykHlhN4w3o&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Hike & Explore New Zealand’s Spectacular South Island",
@@ -6021,6 +6065,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001I8Un2AK",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000vuObYYAU&d=%2Fa%2FVX000003fyo5%2FP0kkWPR2kCnukaq9tKYfMCh.0balHkMg62KxGTmKJVY&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "AMC Boston 20s and 30s - February 2027 Weekend trip to Sugarloaf!",
+      "date": "2027-02-26",
+      "time": "5:00 PM",
+      "dateText": "Friday, February 26, 2027 | 5:00 PM",
+      "dateISO": "2027-02-26T17:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Alpine/Lift Service",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "August Orlow"
+      ],
+      "location": "ME",
+      "online": false,
+      "distanceMi": 346.8,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NOXJ2A4",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
