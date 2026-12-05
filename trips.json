@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T05:23:52.375Z",
+  "fetchedAt": "2026-12-05T16:42:37.351Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 351,
+  "count": 352,
   "trips": [
     {
       "title": "Hike the CT AT : West Cornwall Rd.to Falls Village",
@@ -70,7 +70,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "Walter Lazarz, Sr."
       ],
@@ -653,7 +653,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NBS12AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011rL22YAE&d=%2Fa%2FVX000003xRQg%2F7.6CGuhV3pRefTXmB_3O6XlewBeeqaajjdoQW3aZdTI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Lake Tiorati 8 miles 9:30 a.m. (Moderate)",
@@ -1192,7 +1192,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Lawrence Petrone"
       ],
@@ -1214,7 +1214,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Kenneth Machado"
       ],
@@ -1522,7 +1522,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Susan Davis"
       ],
@@ -2237,6 +2237,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMQf2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012g6gsYAA&d=%2Fa%2FVX000003yuTp%2FzXYj4EHJusL6rjmoaK6PK7mqJc.gcLDt84KhFt59Lkk&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "20s & 30s Narragansett Trail - Long Pond Hike",
+      "date": "2026-12-13",
+      "time": "9:30 AM",
+      "dateText": "Sunday, December 13, 2026 | 9:30 AM",
+      "dateISO": "2026-12-13T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jared Mitchell"
+      ],
+      "location": "Hopkinton, RI",
+      "online": false,
+      "distanceMi": 125.7,
+      "chapter": "0015000001Sg066AAB",
+      "chapterName": "Narragansett",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNub2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012odZMYAY&d=%2Fa%2FVX000003zBcj%2Fj3MIdsWoDvTf2n3v4fwWJTchuhGyzjWLlCJMs5thZhg&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -6384,7 +6406,7 @@
       "activityType": "Wilderness First Aid",
       "subType": "Wilderness First Aid",
       "programType": "Professional Guides",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "AMC Outdoor Learning"
       ],
