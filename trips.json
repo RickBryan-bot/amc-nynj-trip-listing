@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T01:22:29.540Z",
+  "fetchedAt": "2026-12-06T12:47:07.035Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -17,28 +17,6 @@
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
   "count": 332,
   "trips": [
-    {
-      "title": "Backpacking: Appalachian Trail near Front Royal, VA — 8.4 Miles",
-      "date": "2026-12-05",
-      "time": "10:30 AM",
-      "dateText": "Saturday, December 5, 2026 | 10:30 AM",
-      "dateISO": "2026-12-05T10:30:00-05:00",
-      "activityType": "Backpacking",
-      "subType": "Backpacking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Brian Finkle"
-      ],
-      "location": "Markham, VA",
-      "online": false,
-      "distanceMi": 251.1,
-      "chapter": "0015000001Sg06EAAR",
-      "chapterName": "Potomac",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001M7Ld2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zvjIDYAY&d=%2Fa%2FVX000003sV0H%2FWdawP.JqF.VXPFSkJYZwmjzGgudBwuqpwEi8zuImaLg&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
     {
       "title": "WHP: Blue Hills Sunday",
       "date": "2026-12-06",
@@ -521,7 +499,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NI3h2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012GlSyYAK&d=%2Fa%2FVX000003y6C5%2FzN1_2ISLHum.7zPZyKHMmaA.bbFB_ng3bOkKnTCjv2w&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Moderate hike at Mile of Ledges, Terryville/Burlington",
@@ -675,7 +653,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001JhLd2AK",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xPGsUYAW&d=%2Fa%2FVX000003kslF%2FXlDPCdgdH2JIHMdLsjegnOJrJe6.3mdQvdHRoqNTRS0&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "20s/30s Providence River After Work Walk",
@@ -3062,7 +3040,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Walt Yarbrough"
       ],
@@ -3340,28 +3318,6 @@
       "openForRegistration": true
     },
     {
-      "title": "SEM Winter Hike & Learn #3",
-      "date": "2026-12-22",
-      "time": "9:00 AM",
-      "dateText": "Tuesday, December 22, 2026 | 9:00 AM",
-      "dateISO": "2026-12-22T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Diane Simms"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.7,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MCwP2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000100xu6YAA&d=%2Fa%2FVX000003snOb%2Fm0MBW.m2UiulnNIV7tT4FM_dIUyEiVSdwI21z3w6AHE&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Fitness Hike - Borderland State Park",
       "date": "2026-12-22",
       "time": "9:00 AM",
@@ -3382,6 +3338,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NI5J2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012GNqEYAW&d=%2Fa%2FVX000003y6Dh%2FrFifZ7isdRI9RcCA0C6pu9MZPzBzBDV4rP20XBSnYNY&oid=00D50000000cBTwEAM",
       "openForRegistration": false
+    },
+    {
+      "title": "SEM Winter Hike & Learn #3",
+      "date": "2026-12-22",
+      "time": "9:00 AM",
+      "dateText": "Tuesday, December 22, 2026 | 9:00 AM",
+      "dateISO": "2026-12-22T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Diane Simms"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.7,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MCwP2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000100xu6YAA&d=%2Fa%2FVX000003snOb%2Fm0MBW.m2UiulnNIV7tT4FM_dIUyEiVSdwI21z3w6AHE&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
     },
     {
       "title": "Moderate Hike B3C on Soapstone Mountain, Somers",
@@ -3468,7 +3446,7 @@
       "chapter": "0015000001Sg06DAAR",
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQ652AG",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013NQE5YAO&d=%2Fa%2FVX0000040CTV%2FEbN0XjYsgrf5kwF45riPoKcr3LGstj.FkVSnahi7dw4&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -4239,7 +4217,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LMmX2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zCbYXYA0&d=%2Fa%2FVX000003qIgf%2FC54.BxPoTubifdZC0oywjDhZCwfdz3msBGUr3f2c.4M&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Climb of Windham High Peak in the Catskills (Moderate)",
@@ -4569,6 +4547,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N8p72AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011IXSjYAO&d=%2Fa%2FVX000003wZV7%2FV3dNmD5uK.NogzYRF_.ew8k.G0WWh0Ztfh_uRhmkwFM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Cape Hike - Dead Neck Peninsula, Mashpee",
+      "date": "2027-01-16",
+      "time": "9:45 AM",
+      "dateText": "Saturday, January 16, 2027 | 9:45 AM",
+      "dateISO": "2027-01-16T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Kenric Anderberg"
+      ],
+      "location": "Mashpee, MA",
+      "online": false,
+      "distanceMi": 189.2,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGoH2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000128GPLYA2&d=%2Fa%2FVX000003xw9V%2FsdOJjkS93mChB7HWSfL9MZiQZDYTL5A0v9KRtCneAAw&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
