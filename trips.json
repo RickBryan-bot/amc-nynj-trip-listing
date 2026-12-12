@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T09:56:02.568Z",
+  "fetchedAt": "2026-12-12T04:52:13.897Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,140 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 331,
+  "count": 337,
   "trips": [
-    {
-      "title": "Leominster State Forest Hike--Rolling Hills on a Friday",
-      "date": "2026-12-11",
-      "time": "8:30 AM",
-      "dateText": "Friday, December 11, 2026 | 8:30 AM",
-      "dateISO": "2026-12-11T08:30:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Waitlist",
-      "leaders": [
-        "Amy Kelliher"
-      ],
-      "location": "Westminster, MA",
-      "online": false,
-      "distanceMi": 163.6,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N7mb2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011NaWPYA0&d=%2Fa%2FVX000003wh1F%2FAl935SPIGlc7UUWZn3vmiQXH0FgQMzAM0pT64fXJxjw&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
-      "title": "Hook Mountain Out-and-Back to Nyack Beach! 8 miles (Vigorous)",
-      "date": "2026-12-11",
-      "time": "8:45 AM",
-      "dateText": "Friday, December 11, 2026 | 8:45 AM",
-      "dateISO": "2026-12-11T08:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Anastasia Tavarez"
-      ],
-      "location": "Valley Cottage, NY",
-      "online": false,
-      "distanceMi": 25.9,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NVov2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013kTb4YAE&d=%2Fa%2FVX0000040tyH%2FiNiSxS4tMseh6qlzgGixg6J9vZ1IZlaFMwfwoCc7i8g&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Cornell Mine Trail, Bear Mt. State Park 9 AM (Vigorous)",
-      "date": "2026-12-11",
-      "time": "9:00 AM",
-      "dateText": "Friday, December 11, 2026 | 9:00 AM",
-      "dateISO": "2026-12-11T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Rolande Hodel"
-      ],
-      "location": "NY",
-      "online": false,
-      "distanceMi": 36.7,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NT3x2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013O5h8YAC&d=%2Fa%2FVX0000040EQT%2FJ_qgRKB7_nHvL9RdguLLeYbZV7SvFWAVB4aT_z26xDk&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Ken Lockwood Gorge: Easy 3.2 mile River Walk with optional outing afterwards",
-      "date": "2026-12-11",
-      "time": "9:45 AM",
-      "dateText": "Friday, December 11, 2026 | 9:45 AM",
-      "dateISO": "2026-12-11T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Kathryn Douglas"
-      ],
-      "location": "Lebanon Township, NJ",
-      "online": false,
-      "distanceMi": 47.4,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NKBx2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012QprgYAC&d=%2Fa%2FVX000003yPhl%2FFsEOsCaUwARsRbY_VSSp75S1HMrF33XESTtRKBT79E8&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "LET'S HIKE GEORGETOWN-ROWLEY STATE FOREST/ROWLEY MA",
-      "date": "2026-12-11",
-      "time": "10:00 AM",
-      "dateText": "Friday, December 11, 2026 | 10:00 AM",
-      "dateISO": "2026-12-11T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Richard Lombard"
-      ],
-      "location": "Rowley, MA",
-      "online": false,
-      "distanceMi": 315.2,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNMj2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012nLT3YAM&d=%2Fa%2FVX000003z8oX%2FYyCsmM_sL_SP4QuYjKWgcuGnKUoobBFcPdOQrYiHz30&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
-      "title": "Friday Night Ferver! Phone Photo Dance Party at the New York Historical Society",
-      "date": "2026-12-11",
-      "time": "3:45 PM",
-      "dateText": "Friday, December 11, 2026 | 3:45 PM",
-      "dateISO": "2026-12-11T15:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Local Walks",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Rebeca Galbinski"
-      ],
-      "location": "New York, NY",
-      "online": false,
-      "distanceMi": 0.8,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NVaP2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013iOduYAE&d=%2Fa%2FVX0000040o8z%2FkliUBMwtCWK7FGmu85rCUkiH1w2wLCJLbhhswfd9EQk&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
     {
       "title": "Blue hills Skyline End to End",
       "date": "2026-12-12",
@@ -378,7 +246,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "Theresa Oravec"
       ],
@@ -436,28 +304,6 @@
       "openForRegistration": true
     },
     {
-      "title": "HOLYOKE’S HISTORIC CANALS AND DAM TOUR",
-      "date": "2026-12-12",
-      "time": "10:00 AM",
-      "dateText": "Saturday, December 12, 2026 | 10:00 AM",
-      "dateISO": "2026-12-12T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Nancy Condon"
-      ],
-      "location": "Holyoke, MA",
-      "online": false,
-      "distanceMi": 121.7,
-      "chapter": "0015000001Sg05xAAB",
-      "chapterName": "Western Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRq92AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000btfzqYAA&d=%2Fa%2FUN0000090qcX%2FtnPNr9VONtDVCmLBBjPj1BhvM0BQKxzUd.w8jqmjXVs&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "The Quabbin Reservoir, Gate 22",
       "date": "2026-12-12",
       "time": "10:00 AM",
@@ -480,6 +326,28 @@
       "openForRegistration": true
     },
     {
+      "title": "HOLYOKE’S HISTORIC CANALS AND DAM TOUR",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 12, 2026 | 10:00 AM",
+      "dateISO": "2026-12-12T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Nancy Condon"
+      ],
+      "location": "Holyoke, MA",
+      "online": false,
+      "distanceMi": 121.7,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRq92AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000btfzqYAA&d=%2Fa%2FUN0000090qcX%2FtnPNr9VONtDVCmLBBjPj1BhvM0BQKxzUd.w8jqmjXVs&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Trail Trace the Blue Hills - Fowl Meadow",
       "date": "2026-12-12",
       "time": "10:00 AM",
@@ -499,7 +367,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NJSn2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012LyyqYAC&d=%2Fa%2FVX000003yEw1%2Fa5JNx60dGAav6ozF.LsI4mE1Rod6NeUPslYYvmCkiUk&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "20s and 30s Burrage Pond",
@@ -730,7 +598,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "George Rockett"
       ],
@@ -785,7 +653,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMQf2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012g6gsYAA&d=%2Fa%2FVX000003yuTp%2FzXYj4EHJusL6rjmoaK6PK7mqJc.gcLDt84KhFt59Lkk&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "20s & 30s Narragansett Trail - Long Pond Hike",
@@ -807,6 +675,28 @@
       "chapterName": "Narragansett",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNub2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012odZMYAY&d=%2Fa%2FVX000003zBcj%2Fj3MIdsWoDvTf2n3v4fwWJTchuhGyzjWLlCJMs5thZhg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "URBAN WALK:  Morning Nature Walk in Inwood Hill Park",
+      "date": "2026-12-13",
+      "time": "10:00 AM",
+      "dateText": "Sunday, December 13, 2026 | 10:00 AM",
+      "dateISO": "2026-12-13T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Local Walks",
+      "programType": "Staff Activities",
+      "status": "Published",
+      "leaders": [
+        "Chloe Baumann"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 7.5,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWBV2A4",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -1038,7 +928,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Joanne Newton"
       ],
@@ -1126,7 +1016,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "Lisa Kleiman"
       ],
@@ -1390,7 +1280,7 @@
       "activityType": "Social",
       "subType": "Local Socials",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Carlos Moriella"
       ],
@@ -1822,6 +1712,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Columbia Rail Trail Walk: Easy five miles with an option for shortening; optional outing to cafe afterwards",
+      "date": "2026-12-18",
+      "time": "9:45 AM",
+      "dateText": "Friday, December 18, 2026 | 9:45 AM",
+      "dateISO": "2026-12-18T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Kathryn Douglas"
+      ],
+      "location": "High Bridge, NJ",
+      "online": false,
+      "distanceMi": 48.6,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWTF2A4",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013pnsZYAQ&d=%2Fa%2FVX00000416XJ%2FAI5bocMdiwTWtDAYqAxGPGH8eKYnxeKlBzU1lhRVUXA&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Short hike and visit to the Festival of Silver Lights, Meriden",
       "date": "2026-12-18",
       "time": "2:15 PM",
@@ -1863,6 +1775,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX0000019vT72AI",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000Z7fzxYAB&d=%2Fa%2FUN000008ctdB%2FmIpaTDsvFIhA49DLrhzh0jhdhOk6TVFgQdwvIA0ytTg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "(20s/30s/40s) Weekly Winter Social - Board Game Night!",
+      "date": "2026-12-18",
+      "time": "5:00 PM",
+      "dateText": "Friday, December 18, 2026 | 5:00 PM",
+      "dateISO": "2026-12-18T17:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Ethan Guertin"
+      ],
+      "location": "Deerfield, MA",
+      "online": false,
+      "distanceMi": 138.4,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NW9t2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013nv2yYAA&d=%2Fa%2FVX0000040zcH%2FIaaLLpb8q.y7sYOuMN.fVe2ok8A4klc0fs2SCbESZuI&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1954,6 +1888,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Minsi Lake Preserve Loop",
+      "date": "2026-12-19",
+      "time": "9:00 AM",
+      "dateText": "Saturday, December 19, 2026 | 9:00 AM",
+      "dateISO": "2026-12-19T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Greg Bernet"
+      ],
+      "location": "Bangor, PA",
+      "online": false,
+      "distanceMi": 63.4,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWD72AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013ozviYAA&d=%2Fa%2FVX0000041381%2F.o7OZUt_G4N6rj1FkFma3Uy4BipAdFjVhN3lp9jyg2k&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Wildlife Transect-AT June Mtn Area",
       "date": "2026-12-19",
       "time": "9:00 AM",
@@ -1984,7 +1940,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Diane Simms"
       ],
@@ -2218,6 +2174,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Voorhees State Park & The Highlands Trail",
+      "date": "2026-12-20",
+      "time": "9:30 AM",
+      "dateText": "Sunday, December 20, 2026 | 9:30 AM",
+      "dateISO": "2026-12-20T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Greg Bernet"
+      ],
+      "location": "Lebanon Township, NJ",
+      "online": false,
+      "distanceMi": 47.9,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWZh2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013r61pYAA&d=%2Fa%2FVX00000417jV%2Fb4HYZbWAyDWYWUNFL8zkpAZBfuzRX5Hht.swTKqdjxA&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Cape Hikes - Johns Pond Park Conservation Area, Mashpee",
       "date": "2026-12-20",
       "time": "9:45 AM",
@@ -2262,28 +2240,6 @@
       "openForRegistration": true
     },
     {
-      "title": "20s/30s 5 Mile Hike through Jacobsburg State Park",
-      "date": "2026-12-20",
-      "time": "10:00 AM",
-      "dateText": "Sunday, December 20, 2026 | 10:00 AM",
-      "dateISO": "2026-12-20T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Full",
-      "leaders": [
-        "Welles Lobb"
-      ],
-      "location": "Nazareth, PA",
-      "online": false,
-      "distanceMi": 68.5,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGt72AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00001298HeYAI&d=%2Fa%2FVX000003xxbp%2FRe.c9gw7qI_d6vZcJeo7D4McrmbxxYkwlq8401IZD5E&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "French Creek Sunday Morning 10 at 10 Hike",
       "date": "2026-12-20",
       "time": "10:00 AM",
@@ -2303,6 +2259,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NHKX2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010IFzOYAW&d=%2Fa%2FVX000003tYDp%2Flgmd_zwTrDkZ2RRIzON0BLjAgpgEVkWdp1F7iVMZVV8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "20s/30s 5 Mile Hike through Jacobsburg State Park",
+      "date": "2026-12-20",
+      "time": "10:00 AM",
+      "dateText": "Sunday, December 20, 2026 | 10:00 AM",
+      "dateISO": "2026-12-20T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Full",
+      "leaders": [
+        "Welles Lobb"
+      ],
+      "location": "Nazareth, PA",
+      "online": false,
+      "distanceMi": 68.5,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGt72AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00001298HeYAI&d=%2Fa%2FVX000003xxbp%2FRe.c9gw7qI_d6vZcJeo7D4McrmbxxYkwlq8401IZD5E&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2347,6 +2325,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NPl72AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000131vziYAA&d=%2Fa%2FVX000003zYsf%2FPObS7ww_PYsU0gwRoNYp0qzllCerGzMkJSi5dq7b6FI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Goodnight 2026 (Car Campout and Bikepacking)",
+      "date": "2026-12-20",
+      "time": "3:00 PM",
+      "dateText": "Sunday, December 20, 2026 | 3:00 PM",
+      "dateISO": "2026-12-20T15:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "David Winslow"
+      ],
+      "location": "Chesterfield, MA",
+      "online": false,
+      "distanceMi": 126.6,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMYj2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013oUdPYAU&d=%2Fa%2FVX00000411hJ%2F9ZXBrowmQ5LUk8t1QRau9_4eIOdqZiR4nYLxts59NbI&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2746,6 +2746,28 @@
       "openForRegistration": true
     },
     {
+      "title": "[BCMC] Drytooling Gym Night with AMC Boston Climbers at Boston Bouldering Project",
+      "date": "2026-12-22",
+      "time": "7:00 PM",
+      "dateText": "Tuesday, December 22, 2026 | 7:00 PM",
+      "dateISO": "2026-12-22T19:00:00-05:00",
+      "activityType": "Climbing & Mountaineering",
+      "subType": "Gym",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Seda Salar"
+      ],
+      "location": "Boston, MA",
+      "online": false,
+      "distanceMi": 186.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWWT2A4",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013qkXZYAY&d=%2Fa%2FVX00000417Jh%2FODJiWUQQ9aLTDFkdKekwrFR5Fqq5soMu7OjBjsHyht8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "7 Mile Hike:  South Mountain Preserve, Emmaus",
       "date": "2026-12-23",
       "time": "9:45 AM",
@@ -2768,28 +2790,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W3TT",
-      "date": "2026-12-23",
-      "time": "9:45 AM",
-      "dateText": "Wednesday, December 23, 2026 | 9:45 AM",
-      "dateISO": "2026-12-23T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRRx2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
       "date": "2026-12-23",
       "time": "9:45 AM",
@@ -2809,6 +2809,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NROj2AO",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W3TT",
+      "date": "2026-12-23",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 23, 2026 | 9:45 AM",
+      "dateISO": "2026-12-23T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRRx2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3318,33 +3340,11 @@
       "openForRegistration": true
     },
     {
-      "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
+      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
       "date": "2027-01-01",
       "time": "9:00 AM",
       "dateText": "Friday, January 1, 2027 | 9:00 AM",
       "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Dave Marx"
-      ],
-      "location": "New York, NY",
-      "online": false,
-      "distanceMi": 6,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
-      "date": "2027-01-01",
-      "time": "10:00 AM",
-      "dateText": "Friday, January 1, 2027 | 10:00 AM",
-      "dateISO": "2027-01-01T10:00:00-05:00",
       "activityType": "Social",
       "subType": "Festivals & Celebrations",
       "programType": "Volunteer Led",
@@ -3359,6 +3359,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Staff Activities",
+      "status": "Published",
+      "leaders": [
+        "Mari Ishihara"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 6,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3898,7 +3920,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Brian Gollub"
       ],
@@ -3953,6 +3975,28 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NTQX2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013QXZCYA4&d=%2Fa%2FVX0000040I7V%2FBai7eC_cJyrR7SlEDsWEsIpICAQBPGc72t_HkZwE66k&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "(20s/30s/40s) Flyering Day & Social",
+      "date": "2027-01-09",
+      "time": "10:00 AM",
+      "dateText": "Saturday, January 9, 2027 | 10:00 AM",
+      "dateISO": "2027-01-09T10:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Local Socials",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Hew Hart"
+      ],
+      "location": "Northampton, MA",
+      "online": false,
+      "distanceMi": 128.2,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001JLjJ2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013ogmkYAA&d=%2Fa%2FVX00000411UP%2FxEtfvxkTOOoc3zBPrbUkMAdsoP29KwQTMtci0RNEr9c&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -4462,6 +4506,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Fitness Hike – Noon Hill & Shattuck Reservation",
+      "date": "2027-01-19",
+      "time": "9:00 AM",
+      "dateText": "Tuesday, January 19, 2027 | 9:00 AM",
+      "dateISO": "2027-01-19T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Lawrence Petrone"
+      ],
+      "location": "Medfield, MA",
+      "online": false,
+      "distanceMi": 168.4,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NVvN2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013ktYkYAI&d=%2Fa%2FVX0000040vbt%2FuiAmn_U1dTsU9A4GVNt2trLzYTpG00_1aomjLAOQlwM&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
       "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #5",
       "date": "2027-01-19",
       "time": "9:45 AM",
@@ -4482,6 +4548,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NSr32AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000138SHpYAM&d=%2Fa%2FVX000003zmQz%2FB06wl4xS_9L5lapNWGA4TVc3hi9HWfiX65JqzaMe.NY&oid=00D50000000cBTwEAM",
       "openForRegistration": false
+    },
+    {
+      "title": "Cafe to Coffee to Cafe",
+      "date": "2027-01-20",
+      "time": "10:00 AM",
+      "dateText": "Wednesday, January 20, 2027 | 10:00 AM",
+      "dateISO": "2027-01-20T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Marcia Telthorster"
+      ],
+      "location": "Frenchtown, NJ",
+      "online": false,
+      "distanceMi": 58.9,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWcv2AG",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
     },
     {
       "title": "Effective Meeting Facilitation Workshop",
@@ -4778,7 +4866,7 @@
       "activityType": "Skiing",
       "subType": "Cross Country",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Charles Arsenault"
       ],
@@ -5186,6 +5274,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LMZd2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zC4BDYA0&d=%2Fa%2FVX000003qHz7%2FD9sWjASm1uWB7U7s5obBHVwd1.3i31xX1fARvlRziVA&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "Mont Orford Quebec Winter Sports Weekend Jouvence 2027",
+      "date": "2027-02-12",
+      "time": "4:00 PM",
+      "dateText": "Friday, February 12, 2027 | 4:00 PM",
+      "dateISO": "2027-02-12T16:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Cross Country",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "David Loutzenheiser"
+      ],
+      "location": "Orford, QC",
+      "online": false,
+      "distanceMi": 331.3,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N7hl2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Gm1dYAC&d=%2Fa%2FVX000003zzhZ%2FpzkI6h4hdZnOVmlhU4oeVMy8Czxeljwpd5vIYNZlSm8&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Cape Hikes - High Head, Truro",
@@ -6176,6 +6286,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGI12AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000123S37YAE&d=%2Fa%2FVX000003xq2U%2FCuugBHQ8LEe93cNBGXrUVRul6KX_5_w2T2rWwvjQf4o&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "Maine Chapter Leadership Training",
+      "date": "2027-05-01",
+      "time": "9:00 AM",
+      "dateText": "Saturday, May 1, 2027 | 9:00 AM",
+      "dateISO": "2027-05-01T09:00:00-05:00",
+      "activityType": "Outdoor Leadership Training",
+      "subType": "Outdoor Leadership Training",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Scott Guay"
+      ],
+      "location": "Augusta, ME",
+      "online": false,
+      "distanceMi": 324.7,
+      "chapter": "0015000001Sg065AAB",
+      "chapterName": "Maine",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRmv2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000QYQUJYA5&d=%2Fa%2FUN0000074pvx%2FdTVVNAlxhJG6EgISFFqIy6S5aEFUUx8Id3Tp_l7jrwc&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Day Hiking the Appalachian Trail: Georgia",
