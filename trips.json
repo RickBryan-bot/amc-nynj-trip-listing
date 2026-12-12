@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T04:52:13.897Z",
+  "fetchedAt": "2026-12-12T23:31:51.194Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 337,
+  "count": 341,
   "trips": [
     {
       "title": "Blue hills Skyline End to End",
@@ -150,28 +150,6 @@
       "openForRegistration": false
     },
     {
-      "title": "20s-40s Hybrid Wilderness First Aid (WFA) + CPR Course",
-      "date": "2026-12-12",
-      "time": "9:00 AM",
-      "dateText": "Saturday, December 12, 2026 | 9:00 AM",
-      "dateISO": "2026-12-12T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Meetings",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Carly Hodes"
-      ],
-      "location": "Westford, MA",
-      "online": false,
-      "distanceMi": 181.3,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001K1Qn2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmApXYAU&d=%2Fa%2FVX000003lxkT%2FWDQ4lwmubnkBzQvF0u_5zZOPtZ9O1Wlc3boRy_ocr3c&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
       "title": "WHP: Middlesex Fells Saturday",
       "date": "2026-12-12",
       "time": "9:00 AM",
@@ -191,6 +169,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Lc9l2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zPfGFYA0&d=%2Fa%2FVX000003qxDZ%2FjcI54YjAOITak_qc3UjE57565aFvxXSWqADhAQ8azFg&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
+      "title": "20s-40s Hybrid Wilderness First Aid (WFA) + CPR Course",
+      "date": "2026-12-12",
+      "time": "9:00 AM",
+      "dateText": "Saturday, December 12, 2026 | 9:00 AM",
+      "dateISO": "2026-12-12T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Carly Hodes"
+      ],
+      "location": "Westford, MA",
+      "online": false,
+      "distanceMi": 181.3,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001K1Qn2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmApXYAU&d=%2Fa%2FVX000003lxkT%2FWDQ4lwmubnkBzQvF0u_5zZOPtZ9O1Wlc3boRy_ocr3c&oid=00D50000000cBTwEAM",
       "openForRegistration": false
     },
     {
@@ -304,28 +304,6 @@
       "openForRegistration": true
     },
     {
-      "title": "The Quabbin Reservoir, Gate 22",
-      "date": "2026-12-12",
-      "time": "10:00 AM",
-      "dateText": "Saturday, December 12, 2026 | 10:00 AM",
-      "dateISO": "2026-12-12T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "David MacLean"
-      ],
-      "location": "New Salem, MA",
-      "online": false,
-      "distanceMi": 144.9,
-      "chapter": "0015000001Sg05xAAB",
-      "chapterName": "Western Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NBev2AG",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
       "title": "HOLYOKE’S HISTORIC CANALS AND DAM TOUR",
       "date": "2026-12-12",
       "time": "10:00 AM",
@@ -345,6 +323,28 @@
       "chapterName": "Western Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRq92AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000btfzqYAA&d=%2Fa%2FUN0000090qcX%2FtnPNr9VONtDVCmLBBjPj1BhvM0BQKxzUd.w8jqmjXVs&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "The Quabbin Reservoir, Gate 22",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 12, 2026 | 10:00 AM",
+      "dateISO": "2026-12-12T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "David MacLean"
+      ],
+      "location": "New Salem, MA",
+      "online": false,
+      "distanceMi": 144.9,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NBev2AG",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -378,7 +378,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Jonah Sakwa-Novak"
       ],
@@ -774,7 +774,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Laura Reynolds"
       ],
@@ -1360,6 +1360,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Lake Skannatati 8.5 miles 9:00 a.m. (Vigorous)",
+      "date": "2026-12-16",
+      "time": "9:00 AM",
+      "dateText": "Wednesday, December 16, 2026 | 9:00 AM",
+      "dateISO": "2026-12-16T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Rolande Hodel"
+      ],
+      "location": "Tuxedo, NY",
+      "online": false,
+      "distanceMi": 33.1,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWxt2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010LkXCYA0&d=%2Fa%2FVX000003thNZ%2FDVND.PdiQvAqe7grvY2XXWBzeqw1bvd0mrHE2VusoVM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Gym Climbing at CRG Hadley",
       "date": "2026-12-16",
       "time": "6:00 PM",
@@ -1470,28 +1492,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Westwoods – Guilford Land Trust",
-      "date": "2026-12-17",
-      "time": "9:00 AM",
-      "dateText": "Thursday, December 17, 2026 | 9:00 AM",
-      "dateISO": "2026-12-17T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Dennis Jakiela"
-      ],
-      "location": "Guilford, CT",
-      "online": false,
-      "distanceMi": 75.6,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNjJ2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oqkwYAA&d=%2Fa%2FVX000003zBT3%2FF3pClKYrT.CxedAR8FXouZzlycco6K1OGlv3DkekR2E&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Prospect Mountain Preserve, Litchfield, CT - Moderate",
       "date": "2026-12-17",
       "time": "9:00 AM",
@@ -1511,6 +1511,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NBIL2A4",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Westwoods – Guilford Land Trust",
+      "date": "2026-12-17",
+      "time": "9:00 AM",
+      "dateText": "Thursday, December 17, 2026 | 9:00 AM",
+      "dateISO": "2026-12-17T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Dennis Jakiela"
+      ],
+      "location": "Guilford, CT",
+      "online": false,
+      "distanceMi": 75.6,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NNjJ2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012oqkwYAA&d=%2Fa%2FVX000003zBT3%2FF3pClKYrT.CxedAR8FXouZzlycco6K1OGlv3DkekR2E&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1709,6 +1731,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGmf2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000127mhOYAQ&d=%2Fa%2FVX000003xv3l%2FnFgwq9wiIiYRdTGJPXEW46GxZb5l_w8eZ9.b9l0bsmM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Route 106 White Bar trail 9 a.m. (Vigorous)",
+      "date": "2026-12-18",
+      "time": "9:00 AM",
+      "dateText": "Friday, December 18, 2026 | 9:00 AM",
+      "dateISO": "2026-12-18T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Rolande Hodel"
+      ],
+      "location": "Tuxedo, NY",
+      "online": false,
+      "distanceMi": 33.7,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWzV2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013sippYAA&d=%2Fa%2FVX0000041AUT%2FJE3.e9DykKVm0emMsLZWp8dGQqICNxIHunxPG_1CCqA&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2724,6 +2768,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Arlington Heights",
+      "date": "2026-12-22",
+      "time": "10:00 AM",
+      "dateText": "Tuesday, December 22, 2026 | 10:00 AM",
+      "dateISO": "2026-12-22T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Judith Watson"
+      ],
+      "location": "Arlington, MA",
+      "online": false,
+      "distanceMi": 184.7,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUrF2AW",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Full Moon Hike at Borderland State Park",
       "date": "2026-12-22",
       "time": "6:00 PM",
@@ -2876,28 +2942,6 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NVNV2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013gQ7OYAU&d=%2Fa%2FVX0000040lUT%2FIBV_IV2ntEFqC4WJqiy5NHhh6y.M.J1adnYUbehXJwE&oid=00D50000000cBTwEAM",
       "openForRegistration": true
-    },
-    {
-      "title": "Explore Your Inner Winter Hiker Track 1:  Wachusett Full Moon Night Hike",
-      "date": "2026-12-23",
-      "time": "6:00 PM",
-      "dateText": "Wednesday, December 23, 2026",
-      "dateISO": "2026-12-23T18:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Wendy M Dziemian"
-      ],
-      "location": "Princeton, MA",
-      "online": false,
-      "distanceMi": 159.6,
-      "chapter": "0015000001Sg069AAB",
-      "chapterName": "Worcester",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCfp2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011ipnJYAQ&d=%2Fa%2FVX000003xFe1%2FG1yDZt27oCR8LCaERX1zD2Pc3271BigvKed8C7iySsg&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
     },
     {
       "title": "20s & 30s Cold Supermoon Hike at Old Furnace State Park",
@@ -3340,28 +3384,6 @@
       "openForRegistration": true
     },
     {
-      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
-      "date": "2027-01-01",
-      "time": "9:00 AM",
-      "dateText": "Friday, January 1, 2027 | 9:00 AM",
-      "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Festivals & Celebrations",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Eileen Yin"
-      ],
-      "location": "Alpine, NJ",
-      "online": false,
-      "distanceMi": 15.7,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
       "date": "2027-01-01",
       "time": "9:00 AM",
@@ -3381,6 +3403,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Festivals & Celebrations",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Eileen Yin"
+      ],
+      "location": "Alpine, NJ",
+      "online": false,
+      "distanceMi": 15.7,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -4528,6 +4572,28 @@
       "openForRegistration": false
     },
     {
+      "title": "Ashford - Knowlton Hill Preserve (C3C easy/moderate )",
+      "date": "2027-01-19",
+      "time": "9:45 AM",
+      "dateText": "Tuesday, January 19, 2027 | 9:45 AM",
+      "dateISO": "2027-01-19T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "June Powell"
+      ],
+      "location": "Mansfield, CT",
+      "online": false,
+      "distanceMi": 118,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NX9B2AW",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #5",
       "date": "2027-01-19",
       "time": "9:45 AM",
@@ -4594,6 +4660,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Machimoodus State Park, East Haddam (Easy)",
+      "date": "2027-01-21",
+      "time": "10:00 AM",
+      "dateText": "Thursday, January 21, 2027 | 10:00 AM",
+      "dateISO": "2027-01-21T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Steven Braciak"
+      ],
+      "location": "East Haddam, CT",
+      "online": false,
+      "distanceMi": 93,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NX7Z2AW",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Afternoon Tyler Trek - 6- 7 miles",
       "date": "2027-01-21",
       "time": "1:00 PM",
@@ -4614,6 +4702,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUT32AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000ZJiPTYA1&d=%2Fa%2FUN000008ezMj%2FEv5A.v9qGBXtIu484ygAxmDuhT2r5NnOUDb_uIVPQ9E&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "Explore Your Inner Winter Hiker Track 1:  Wachusett Full Moon Night Hike",
+      "date": "2027-01-21",
+      "time": "4:00 PM",
+      "dateText": "Thursday, January 21, 2027",
+      "dateISO": "2027-01-21T16:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Wendy M Dziemian"
+      ],
+      "location": "Princeton, MA",
+      "online": false,
+      "distanceMi": 159.6,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCfp2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011ipnJYAQ&d=%2Fa%2FVX000003xFe1%2FG1yDZt27oCR8LCaERX1zD2Pc3271BigvKed8C7iySsg&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Winter Camping & Hiking in the Catskills Where the Snow is Best",
@@ -4723,6 +4833,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NH2n2AG",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": false
+    },
+    {
+      "title": "Western MA Winter Book Club",
+      "date": "2027-01-25",
+      "time": "6:45 PM",
+      "dateText": "Monday, January 25, 2027 | 6:45 PM",
+      "dateISO": "2027-01-25T18:45:00-05:00",
+      "activityType": "Social",
+      "subType": "Local Socials",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Kathy Martin"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWwH2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013sbmkYAA&d=%2Fa%2FVX0000041APd%2Fxvrb5JUINn9sKn5bdCXWhMjhoyDdToQqFN8dNz_iV68&oid=00D50000000cBTwEAM",
       "openForRegistration": false
     },
     {
@@ -5276,28 +5408,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Mont Orford Quebec Winter Sports Weekend Jouvence 2027",
-      "date": "2027-02-12",
-      "time": "4:00 PM",
-      "dateText": "Friday, February 12, 2027 | 4:00 PM",
-      "dateISO": "2027-02-12T16:00:00-05:00",
-      "activityType": "Skiing",
-      "subType": "Cross Country",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "David Loutzenheiser"
-      ],
-      "location": "Orford, QC",
-      "online": false,
-      "distanceMi": 331.3,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N7hl2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Gm1dYAC&d=%2Fa%2FVX000003zzhZ%2FpzkI6h4hdZnOVmlhU4oeVMy8Czxeljwpd5vIYNZlSm8&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
       "title": "Cape Hikes - High Head, Truro",
       "date": "2027-02-13",
       "time": "9:45 AM",
@@ -5471,28 +5581,6 @@
       "chapterName": "AMC-wide",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LpQL2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000ziWcCYAU&d=%2Fa%2FVX000003rs5N%2FozFqcsGE71pqptxmIvngFOd_KMs2UlpqcXGx21V0Xdg&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Southern VT Winter Weekend at Blue Gentian Lodge – Classic, Skate & Downhill Welcome!",
-      "date": "2027-02-19",
-      "time": "7:00 PM",
-      "dateText": "Friday, February 19, 2027 | 7:00 PM",
-      "dateISO": "2027-02-19T19:00:00-05:00",
-      "activityType": "Skiing",
-      "subType": "Cross Country",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Heather Mills"
-      ],
-      "location": "Londonderry, VT",
-      "online": false,
-      "distanceMi": 179.1,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NKTh2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012RtTNYA0&d=%2Fa%2FVX000003yR21%2F9TaOEV0CIUBizS13P186IM.ss0wsPcVWFf3XeqJ18cc&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
