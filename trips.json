@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T09:03:16.552Z",
+  "fetchedAt": "2026-12-16T20:38:17.607Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,30 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 321,
+  "count": 319,
   "trips": [
-    {
-      "title": "Valley Forge Park Trail Maintenance",
-      "date": "2026-12-16",
-      "time": "8:30 AM",
-      "dateText": "Wednesday, December 16, 2026 | 8:30 AM",
-      "dateISO": "2026-12-16T08:30:00-05:00",
-      "activityType": "Trail Work",
-      "subType": "Trail Work",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Doug Wilson"
-      ],
-      "location": "Malvern, PA",
-      "online": false,
-      "distanceMi": 91.2,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQUH2A4",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000gXc6NYAS&d=%2Fa%2FVX000002pzMr%2FJvQ1ECOGuaPpuonxObuoxY6mNh5dhzF_BcqgbuqlAys&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
     {
       "title": "Lake Skannatati 8.5 miles 9:00 a.m. (Vigorous)",
       "date": "2026-12-16",
@@ -1214,7 +1192,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Jason Bui"
       ],
@@ -1302,7 +1280,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Joanne Newton"
       ],
@@ -2787,7 +2765,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NSe92AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013BkmrYAC&d=%2Fa%2FVX000003zrNR%2F3vEGyG0s2zwhA2gIZWQuaX8GqTEWE9VH.ykHlhN4w3o&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #3",
@@ -3340,28 +3318,6 @@
       "openForRegistration": false
     },
     {
-      "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #4",
-      "date": "2027-01-12",
-      "time": "10:00 AM",
-      "dateText": "Tuesday, January 12, 2027 | 10:00 AM",
-      "dateISO": "2027-01-12T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "William Belben"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.7,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXQv2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013NQE5YAO&d=%2Fa%2FVX0000040CTV%2FEbN0XjYsgrf5kwF45riPoKcr3LGstj.FkVSnahi7dw4&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
       "title": "Social Event at Indoor climbing gym - Hoboken",
       "date": "2027-01-12",
       "time": "7:00 PM",
@@ -3846,28 +3802,6 @@
       "openForRegistration": false
     },
     {
-      "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #5",
-      "date": "2027-01-19",
-      "time": "10:00 AM",
-      "dateText": "Tuesday, January 19, 2027 | 10:00 AM",
-      "dateISO": "2027-01-19T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "William Belben"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.7,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXSX2A4",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013NQE5YAO&d=%2Fa%2FVX0000040CTV%2FEbN0XjYsgrf5kwF45riPoKcr3LGstj.FkVSnahi7dw4&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
       "title": "Cafe to Coffee to Cafe",
       "date": "2027-01-20",
       "time": "10:00 AM",
@@ -4040,6 +3974,28 @@
       "chapter": "0015000001Sg064AAB",
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Hst32AC",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "TRAILS & TABLES: A Winter Plant-Powered Gathering!",
+      "date": "2027-01-23",
+      "time": "9:45 AM",
+      "dateText": "Saturday, January 23, 2027 | 9:45 AM",
+      "dateISO": "2027-01-23T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Peni MacMeekin"
+      ],
+      "location": "Blairstown, NJ",
+      "online": false,
+      "distanceMi": 56.2,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NZkT2AW",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
@@ -4954,7 +4910,7 @@
       "activityType": "Skiing",
       "subType": "Cross Country",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Dia Prantis"
       ],
@@ -4986,7 +4942,7 @@
       "chapter": null,
       "chapterName": "AMC-wide",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LpQL2A0",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000ziWcCYAU&d=%2Fa%2FVX000003rs5N%2FozFqcsGE71pqptxmIvngFOd_KMs2UlpqcXGx21V0Xdg&oid=00D50000000cBTwEAM",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
