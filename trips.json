@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T03:59:32.944Z",
+  "fetchedAt": "2026-12-17T10:50:36.604Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 321,
+  "count": 320,
   "trips": [
     {
       "title": "Mount Watatic to Stony Top",
@@ -3250,28 +3250,6 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYYH2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000141KjTYAU&d=%2Fa%2FVX0000041Qar%2FKj46bEYCrUwZ1gnIsaOuK72f96yHD_nORxVXwVMEx.Q&oid=00D50000000cBTwEAM",
       "openForRegistration": true
-    },
-    {
-      "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #4",
-      "date": "2027-01-12",
-      "time": "9:45 AM",
-      "dateText": "Tuesday, January 12, 2027 | 9:45 AM",
-      "dateISO": "2027-01-12T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Diane Simms"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.7,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRbd2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013BkmrYAC&d=%2Fa%2FVX000003zrNR%2F3vEGyG0s2zwhA2gIZWQuaX8GqTEWE9VH.ykHlhN4w3o&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
     },
     {
       "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #4",
