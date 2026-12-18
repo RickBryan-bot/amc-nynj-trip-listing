@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T10:13:03.779Z",
+  "fetchedAt": "2026-12-18T17:10:18.518Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 313,
+  "count": 316,
   "trips": [
     {
       "title": "Rerouted Friday hike!!!   Gate Hill, R 106 parking at SBM trail (Moderate)",
@@ -378,7 +378,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Marc Hurwitz"
       ],
@@ -414,28 +414,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Northwest Park, Windsor CT (C3D) 5 miles",
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "dateText": "Saturday, December 19, 2026 | 10:00 AM",
-      "dateISO": "2026-12-19T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Leo Pon"
-      ],
-      "location": "Windsor, CT",
-      "online": false,
-      "distanceMi": 102.6,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Na2D2AS",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000SLn4GYAT&d=%2Fa%2FUN000007OXd7%2F0VrUWmNGM6NHTIp5S8ABNBxLWS9uoK.dSxsr3xiWBfw&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Hike, Mattatuck Trail, Wolcott",
       "date": "2026-12-19",
       "time": "10:00 AM",
@@ -455,6 +433,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXsL2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013wYFBYA2&d=%2Fa%2FVX0000041FcD%2FDqhdlxbknrWDk53_obGcP1b.KqdS.sKL3PgJiMOw5N8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Northwest Park, Windsor CT (C3D) 5 miles",
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 19, 2026 | 10:00 AM",
+      "dateISO": "2026-12-19T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Leo Pon"
+      ],
+      "location": "Windsor, CT",
+      "online": false,
+      "distanceMi": 102.6,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Na2D2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000SLn4GYAT&d=%2Fa%2FUN000007OXd7%2F0VrUWmNGM6NHTIp5S8ABNBxLWS9uoK.dSxsr3xiWBfw&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -543,7 +543,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N9zh2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011PhQVYA0&d=%2Fa%2FVX000003wjsf%2FsW7BALm6i.1tP.WOCMNPQrVw7tJoagXJUOBsNGpOMgk&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "AMC NY/NJ 20s and 30s Winter Kickoff Happy Hour",
@@ -565,28 +565,6 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NY8T2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000kKIb2YAG&d=%2Fa%2FVX0000034TEb%2FU0Yo0E0CQsKNuKI8FzEM7bJ_WTG_mqzrIG9Z7AoSEKM&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "20s & 30s Level99 & Christmas Yankee Swap",
-      "date": "2026-12-19",
-      "time": "4:30 PM",
-      "dateText": "Saturday, December 19, 2026 | 4:30 PM",
-      "dateISO": "2026-12-19T16:30:00-05:00",
-      "activityType": "Social",
-      "subType": "Local Socials",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Lee Thao"
-      ],
-      "location": "West Hartford, CT",
-      "online": false,
-      "distanceMi": 91.9,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NM8v2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013L3yPYAS&d=%2Fa%2FVX00000408RV%2FwL6lJj5JCAT1ZOfD0YBDtdrqW02Se57whWxqE7jpN3Y&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1302,7 +1280,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "William Cannon"
       ],
@@ -1313,7 +1291,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LjRN2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zWY0RYAW&d=%2Fa%2FVX000003rHXF%2FWfQN5yZPLlP0ejt4RCO7I2UByAi6hdc1aiGAz20aNQM&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "[BCMC] Drytooling Gym Night with AMC Boston Climbers at Boston Bouldering Project",
@@ -1404,28 +1382,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W3TT",
-      "date": "2026-12-23",
-      "time": "9:45 AM",
-      "dateText": "Wednesday, December 23, 2026 | 9:45 AM",
-      "dateISO": "2026-12-23T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRRx2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
       "date": "2026-12-23",
       "time": "9:45 AM",
@@ -1445,6 +1401,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NROj2AO",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W3TT",
+      "date": "2026-12-23",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 23, 2026 | 9:45 AM",
+      "dateISO": "2026-12-23T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRRx2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1580,6 +1558,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Fast and Light - Post-Christmas Hike at the Cape Cod Canal",
+      "date": "2026-12-26",
+      "time": "8:15 AM",
+      "dateText": "Saturday, December 26, 2026 | 8:15 AM",
+      "dateISO": "2026-12-26T08:15:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Brian Gollub"
+      ],
+      "location": "Bourne, MA",
+      "online": false,
+      "distanceMi": 187.8,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NbJF2A0",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000xmVZ4YAM&d=%2Fa%2FVX000003m05d%2FMRoQ.CM4U9dtZk0O.WEnB.yJdKgeJBvOksDQ6onLGv8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Explore Your Inner Winter Hiker (Track 1) - Callahan State Park",
       "date": "2026-12-26",
       "time": "9:30 AM",
@@ -1668,6 +1668,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Ponkapoag East hike - Randolph",
+      "date": "2026-12-27",
+      "time": "9:00 AM",
+      "dateText": "Sunday, December 27, 2026 | 9:00 AM",
+      "dateISO": "2026-12-27T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Kay Bowes"
+      ],
+      "location": "Randolph, MA",
+      "online": false,
+      "distanceMi": 179.9,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYOb2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000140pMJYAY&d=%2Fa%2FVX0000041PtJ%2FwZD5y1CQvsc2M4ySRZEJEF5MFtNyKf60e9MrGWJ0kRk&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "20s and 30s Blue Hills Moderate Hike #5 Finale!",
       "date": "2026-12-27",
       "time": "10:00 AM",
@@ -1698,7 +1720,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Patricia Woodruff"
       ],
@@ -1863,6 +1885,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NSHZ2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013M4qlYAC&d=%2Fa%2FVX0000040AWX%2FNca0VeTeQXXJL11.49467pbU2kTAOeEFJUeGZMYCbSM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W4TT",
+      "date": "2026-12-30",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 30, 2026",
+      "dateISO": "2026-12-30T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "William Doherty"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYd72AG",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -4174,6 +4218,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCkf2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011iLCXYA2&d=%2Fa%2FVX000003xFNt%2F2PeZ3SQjQCgmaNH5OIBYkwTCSoZZy5CCf_FXUJO6i8w&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "Boston Ski - Craftsbury Cross Country.  29-31 January 2027",
+      "date": "2027-01-29",
+      "time": "12:00 PM",
+      "dateText": "Friday, January 29, 2027 | 12:00 PM",
+      "dateISO": "2027-01-29T12:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Cross Country",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Tomas Kuchta"
+      ],
+      "location": "Craftsbury, VT",
+      "online": false,
+      "distanceMi": 282.5,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NaGj2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014GccqYAC&d=%2Fa%2FVX0000041vrZ%2F11QOMcIla04Bm3.4sP_dfg.kQkReGOGuXURgTZjU7xo&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Winter Backpacking Skills Workshop 2027",
