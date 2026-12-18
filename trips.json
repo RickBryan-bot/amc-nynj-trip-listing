@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T17:10:18.518Z",
+  "fetchedAt": "2026-12-18T23:14:54.760Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 316,
+  "count": 315,
   "trips": [
     {
       "title": "Rerouted Friday hike!!!   Gate Hill, R 106 parking at SBM trail (Moderate)",
@@ -37,28 +37,6 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NaDV2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000nBLswYAG&d=%2Fa%2FVX000003EaBZ%2Fkr44o5A2PkjYtKoFhxIu7vckS0mRIt8m4xsnznoLQKE&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "CANCELLED: Route 106 White Bar trail 9 a.m. (Vigorous)",
-      "date": "2026-12-18",
-      "time": "9:00 AM",
-      "dateText": "Friday, December 18, 2026 | 9:00 AM",
-      "dateISO": "2026-12-18T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Rolande Hodel"
-      ],
-      "location": "Tuxedo, NY",
-      "online": false,
-      "distanceMi": 33.7,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NWzV2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013sippYAA&d=%2Fa%2FVX0000041AUT%2FJE3.e9DykKVm0emMsLZWp8dGQqICNxIHunxPG_1CCqA&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -136,7 +114,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Ethan Guertin"
       ],
@@ -180,7 +158,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Christopher Vieira"
       ],
@@ -290,7 +268,7 @@
       "activityType": "Conservation",
       "subType": "Conservation",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "James Pelletier"
       ],
@@ -744,6 +722,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Mount Taurus and Foundry Preserve (Vigorous)",
+      "date": "2026-12-20",
+      "time": "10:15 AM",
+      "dateText": "Sunday, December 20, 2026 | 10:15 AM",
+      "dateISO": "2026-12-20T10:15:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Harris Morgenstern"
+      ],
+      "location": "Cold Spring, NY",
+      "online": false,
+      "distanceMi": 45,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NbpV2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014PLT3YAO&d=%2Fa%2FVX0000042BUv%2FkU5_jex_Jr7lLHF0rQsXnfSX.foJueo54y603C6nDyg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Hike, Webb Mountain Park, Monroe",
       "date": "2026-12-20",
       "time": "11:45 AM",
@@ -1148,7 +1148,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "Joyce Samet"
       ],
@@ -1698,7 +1698,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Jonah Sakwa-Novak"
       ],
@@ -2108,28 +2108,6 @@
       "openForRegistration": true
     },
     {
-      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
-      "date": "2027-01-01",
-      "time": "9:00 AM",
-      "dateText": "Friday, January 1, 2027 | 9:00 AM",
-      "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Festivals & Celebrations",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Eileen Yin"
-      ],
-      "location": "Alpine, NJ",
-      "online": false,
-      "distanceMi": 15.7,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
       "date": "2027-01-01",
       "time": "9:00 AM",
@@ -2149,6 +2127,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Festivals & Celebrations",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Eileen Yin"
+      ],
+      "location": "Alpine, NJ",
+      "online": false,
+      "distanceMi": 15.7,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3032,28 +3032,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Heat and Cold Related Illnesses - how to recognize and treat - Online Event",
-      "date": "2027-01-11",
-      "time": "7:00 PM",
-      "dateText": "Monday, January 11, 2027 | 7:00 PM",
-      "dateISO": "2027-01-11T19:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Lisa Kleiman"
-      ],
-      "location": "",
-      "online": true,
-      "distanceMi": null,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NM452AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012ca5hYAA&d=%2Fa%2FVX000003yoMn%2FhPB4_IXT7rRXEJLwAbe_o99E_mcXFwZNtxu9NBKKmLk&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Fitness Hike - F Gilbert Hills State Forest",
       "date": "2027-01-12",
       "time": "9:00 AM",
@@ -3428,28 +3406,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Hike/Ramble Around Perkins Farm",
-      "date": "2027-01-16",
-      "time": "9:45 AM",
-      "dateText": "Saturday, January 16, 2027 | 9:45 AM",
-      "dateISO": "2027-01-16T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Walt Yarbrough"
-      ],
-      "location": "Worcester, MA",
-      "online": false,
-      "distanceMi": 153.9,
-      "chapter": "0015000001Sg069AAB",
-      "chapterName": "Worcester",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGY92AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000124shhYAA&d=%2Fa%2FVX000003xrTB%2FvnKhELOZfkbbtAsk3Ew3WDlpIuVS5ghxE0WC_RpFoyA&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Ponkapoag Pond, Canton",
       "date": "2027-01-16",
       "time": "11:00 AM",
@@ -3513,6 +3469,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NY3d2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013xmZSYAY&d=%2Fa%2FVX0000041JG1%2Fiw34yom_J5CbrrpbDCvt6l5G3lBdtrpjIEaK8bVN2Lg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Hike/Ramble Around Perkins Farm",
+      "date": "2027-01-17",
+      "time": "9:45 AM",
+      "dateText": "Sunday, January 17, 2027 | 9:45 AM",
+      "dateISO": "2027-01-17T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Walt Yarbrough"
+      ],
+      "location": "Worcester, MA",
+      "online": false,
+      "distanceMi": 153.9,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NGY92AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000124shhYAA&d=%2Fa%2FVX000003xrTB%2FvnKhELOZfkbbtAsk3Ew3WDlpIuVS5ghxE0WC_RpFoyA&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
