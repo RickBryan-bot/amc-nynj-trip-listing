@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T03:22:07.065Z",
+  "fetchedAt": "2026-12-18T10:13:03.779Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -169,7 +169,7 @@
       "chapterName": "Western Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NFtp2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000121eMnYAI&d=%2Fa%2FVX000003xkpt%2FccFKTQNwi4y8w4i9XKZf0vriIqKOAG0m6Q_illRnhCU&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Sunrike up 'Chussey! (Optional social after)",
@@ -202,7 +202,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Staff Activities",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Mari Ishihara"
       ],
@@ -609,7 +609,7 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LTpd2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zI5KfYAK&d=%2Fa%2FVX000003qcNd%2FhlseR.MbIe4AN3N4Nxr8r0M2cL2TwKMIMq47EsjYVSs&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "EXPLORE YOUR INNER WINTER HIKER (Track I): CROW HILL LEDGES",
@@ -741,7 +741,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LVMn2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000zJPArYAO&d=%2Fa%2FVX000003qehB%2FCwkNbW6gFNdJERKmAyVW3iO6eiOp.agAieXLqAPJMAU&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "20s/30s 5 Mile Hike through Jacobsburg State Park",
@@ -1302,7 +1302,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "William Cannon"
       ],
