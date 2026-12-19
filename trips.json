@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T03:15:32.060Z",
+  "fetchedAt": "2026-12-19T09:45:56.185Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,30 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 313,
+  "count": 312,
   "trips": [
-    {
-      "title": "Introduction to Winter Backpacking in the Central Adirondacks (Dec 18-21, 2026)",
-      "date": "2026-12-18",
-      "time": "5:00 PM",
-      "dateText": "Friday, December 18, 2026 | 5:00 PM",
-      "dateISO": "2026-12-18T17:00:00-05:00",
-      "activityType": "Backpacking",
-      "subType": "Backpacking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "David Mong"
-      ],
-      "location": "Tupper Lake, NY",
-      "online": false,
-      "distanceMi": 244.2,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX0000019vT72AI",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000Z7fzxYAB&d=%2Fa%2FUN000008ctdB%2FmIpaTDsvFIhA49DLrhzh0jhdhOk6TVFgQdwvIA0ytTg&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
     {
       "title": "Sunrike up 'Chussey! (Optional social after)",
       "date": "2026-12-19",
@@ -1148,7 +1126,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Naturalist Program",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Judith Watson"
       ],
@@ -1610,7 +1588,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Jonah Sakwa-Novak"
       ],
