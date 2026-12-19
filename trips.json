@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:18:29.042Z",
+  "fetchedAt": "2026-12-19T22:40:05.268Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 313,
+  "count": 315,
   "trips": [
     {
       "title": "Sunrike up 'Chussey! (Optional social after)",
@@ -158,7 +158,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Diane Simms"
       ],
@@ -260,28 +260,6 @@
       "openForRegistration": false
     },
     {
-      "title": "Northwest Park, Windsor CT (C3D) 5 miles",
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "dateText": "Saturday, December 19, 2026 | 10:00 AM",
-      "dateISO": "2026-12-19T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Leo Pon"
-      ],
-      "location": "Windsor, CT",
-      "online": false,
-      "distanceMi": 102.6,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Na2D2AS",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000SLn4GYAT&d=%2Fa%2FUN000007OXd7%2F0VrUWmNGM6NHTIp5S8ABNBxLWS9uoK.dSxsr3xiWBfw&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Hike, Mattatuck Trail, Wolcott",
       "date": "2026-12-19",
       "time": "10:00 AM",
@@ -301,6 +279,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXsL2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013wYFBYA2&d=%2Fa%2FVX0000041FcD%2FDqhdlxbknrWDk53_obGcP1b.KqdS.sKL3PgJiMOw5N8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Northwest Park, Windsor CT (C3D) 5 miles",
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 19, 2026 | 10:00 AM",
+      "dateISO": "2026-12-19T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Leo Pon"
+      ],
+      "location": "Windsor, CT",
+      "online": false,
+      "distanceMi": 102.6,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Na2D2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000SLn4GYAT&d=%2Fa%2FUN000007OXd7%2F0VrUWmNGM6NHTIp5S8ABNBxLWS9uoK.dSxsr3xiWBfw&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -576,7 +576,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "Welles Lobb"
       ],
@@ -642,7 +642,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Local Walks",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Rebeca Galbinski"
       ],
@@ -1492,28 +1492,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W3TT",
-      "date": "2026-12-26",
-      "time": "9:45 AM",
-      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
-      "dateISO": "2026-12-26T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
       "date": "2026-12-26",
       "time": "9:45 AM",
@@ -1533,6 +1511,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRTZ2A4",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W3TT",
+      "date": "2026-12-26",
+      "time": "9:45 AM",
+      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
+      "dateISO": "2026-12-26T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2174,6 +2174,28 @@
       "openForRegistration": true
     },
     {
+      "title": "20s & 30s Falls Cutoff, Jessie Girard, Charles Pack, Bowen Loop Hike at People's State Forest.",
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "dateText": "Saturday, January 2, 2027 | 10:00 AM",
+      "dateISO": "2027-01-02T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Lee Thao"
+      ],
+      "location": "Riverton, CT",
+      "online": false,
+      "distanceMi": 95.3,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcLl2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014RCFBYA4&d=%2Fa%2FVX0000042EPZ%2FXTpOHqTwWBNvq70EeTHZmqPm92R5rJh79yNA9obcUC0&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Annual Belle Isle State Park Backpacking – 3 Miles",
       "date": "2027-01-02",
       "time": "2:30 PM",
@@ -2358,7 +2380,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Amy Kelliher"
       ],
@@ -2721,6 +2743,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUPp2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000SHySfYAL&d=%2Fa%2FUN000007Nhuf%2FBZBrl7Fj6O_6Wz3.LngMgkFSH_X3bGPnmu25YVVxp6s&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Ken Lockwood Gorge: Easy out and back river walk (4-5 miles) with optional cafe outing afterwards",
+      "date": "2027-01-08",
+      "time": "9:45 AM",
+      "dateText": "Friday, January 8, 2027 | 9:45 AM",
+      "dateISO": "2027-01-08T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Kathryn Douglas"
+      ],
+      "location": "Lebanon Township, NJ",
+      "online": false,
+      "distanceMi": 47.4,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcK92AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014R6cnYAC&d=%2Fa%2FVX0000042EJ7%2Fi6jA.EyQ_sK_qddZYqYzxuu7JdyZAJ1RytyGC7Y02lo&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
