@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:57:39.278Z",
+  "fetchedAt": "2026-12-20T09:50:31.941Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,30 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 300,
+  "count": 299,
   "trips": [
-    {
-      "title": "Winter Solstice Cold Weather Backpacking: One night out",
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "dateText": "Saturday, December 19, 2026 | 10:00 AM",
-      "dateISO": "2026-12-19T10:00:00-05:00",
-      "activityType": "Backpacking",
-      "subType": "Backpacking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Peg Barratt"
-      ],
-      "location": "Delaplane, VA",
-      "online": false,
-      "distanceMi": 244.1,
-      "chapter": "0015000001Sg06EAAR",
-      "chapterName": "Potomac",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Lcg12AC",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
     {
       "title": "Catskills Backcountry Ski Touring - 12/20/26",
       "date": "2026-12-20",
@@ -3623,7 +3601,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NH2n2AG",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "URBAN WALK: Brooklyn Bridge Crossing - New Members Welcome!",
