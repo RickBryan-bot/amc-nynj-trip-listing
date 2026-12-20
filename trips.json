@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T09:50:31.941Z",
+  "fetchedAt": "2026-12-20T16:34:41.142Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 299,
+  "count": 307,
   "trips": [
     {
       "title": "Catskills Backcountry Ski Touring - 12/20/26",
@@ -378,7 +378,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Mary Anne Hardy"
       ],
@@ -543,7 +543,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NI5J2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012GNqEYAW&d=%2Fa%2FVX000003y6Dh%2FrFifZ7isdRI9RcCA0C6pu9MZPzBzBDV4rP20XBSnYNY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "SEM Winter Hike & Learn #3",
@@ -565,7 +565,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MCwP2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000100xu6YAA&d=%2Fa%2FVX000003snOb%2Fm0MBW.m2UiulnNIV7tT4FM_dIUyEiVSdwI21z3w6AHE&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Moderate Hike B3C on Soapstone Mountain, Somers",
@@ -708,7 +708,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "William Belben"
       ],
@@ -719,7 +719,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQ652AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013NQE5YAO&d=%2Fa%2FVX0000040CTV%2FEbN0XjYsgrf5kwF45riPoKcr3LGstj.FkVSnahi7dw4&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Arlington Heights",
@@ -876,28 +876,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W4TT",
-      "date": "2026-12-23",
-      "time": "9:45 AM",
-      "dateText": "Wednesday, December 23, 2026",
-      "dateISO": "2026-12-23T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NROj2AO",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W3TT",
       "date": "2026-12-23",
       "time": "9:45 AM",
@@ -917,6 +895,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRRx2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W4TT",
+      "date": "2026-12-23",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 23, 2026",
+      "dateISO": "2026-12-23T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NROj2AO",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -1140,28 +1140,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W3TT",
-      "date": "2026-12-26",
-      "time": "9:45 AM",
-      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
-      "dateISO": "2026-12-26T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
       "date": "2026-12-26",
       "time": "9:45 AM",
@@ -1181,6 +1159,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRTZ2A4",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W3TT",
+      "date": "2026-12-26",
+      "time": "9:45 AM",
+      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
+      "dateISO": "2026-12-26T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1976,6 +1976,28 @@
       "openForRegistration": true
     },
     {
+      "title": "French Creek Sunday Morning 10 at 10 Hike",
+      "date": "2027-01-03",
+      "time": "10:00 AM",
+      "dateText": "Sunday, January 3, 2027 | 10:00 AM",
+      "dateISO": "2027-01-03T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Elverson, PA",
+      "online": false,
+      "distanceMi": 102.8,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcQb2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010IFzOYAW&d=%2Fa%2FVX000003tYDp%2Flgmd_zwTrDkZ2RRIzON0BLjAgpgEVkWdp1F7iVMZVV8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Cape Hikes - Dennis, MA Crowes Pasture and Cold Storage Beach",
       "date": "2027-01-03",
       "time": "12:45 PM",
@@ -2017,6 +2039,28 @@
       "chapterName": "Maine",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYQD2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000141NqzYAE&d=%2Fa%2FVX0000041QUP%2Fv1nZyoqAWaX19HomEMBmAYJPVwRGo002z.gzcBp2hTs&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Monday Evening Hike in Phoenixville",
+      "date": "2027-01-04",
+      "time": "6:30 PM",
+      "dateText": "Monday, January 4, 2027 | 6:30 PM",
+      "dateISO": "2027-01-04T18:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Phoenixville, PA",
+      "online": false,
+      "distanceMi": 90.3,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcYf2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000Wpc7aYAB&d=%2Fa%2FUN000008EgKX%2F_YL.T2N1KxAfFkF6CRvCfD3VrBg4VeNROys7PRyQwaU&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2446,7 +2490,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Brian Gollub"
       ],
@@ -2614,6 +2658,28 @@
       "openForRegistration": true
     },
     {
+      "title": "French Creek Sunday Morning 10 at 10 Hike",
+      "date": "2027-01-10",
+      "time": "10:00 AM",
+      "dateText": "Sunday, January 10, 2027 | 10:00 AM",
+      "dateISO": "2027-01-10T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Elverson, PA",
+      "online": false,
+      "distanceMi": 102.8,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcSD2A0",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010IFzOYAW&d=%2Fa%2FVX000003tYDp%2Flgmd_zwTrDkZ2RRIzON0BLjAgpgEVkWdp1F7iVMZVV8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Beginner Cross Country Ski Trip at Medawisla Lodge with Maine Master Naturalist",
       "date": "2027-01-10",
       "time": "3:00 PM",
@@ -2633,6 +2699,28 @@
       "chapterName": "Maine",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LiFB2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000clvwGYAQ&d=%2Fa%2FUN00000963u5%2FQPvpQYveuEuVSn5fte2AJYyt0q2fis2o.ylXM0oW4so&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Monday Evening Hike in Phoenixville",
+      "date": "2027-01-11",
+      "time": "6:30 PM",
+      "dateText": "Monday, January 11, 2027 | 6:30 PM",
+      "dateISO": "2027-01-11T18:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Phoenixville, PA",
+      "online": false,
+      "distanceMi": 90.3,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcQc2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000Wpc7aYAB&d=%2Fa%2FUN000008EgKX%2F_YL.T2N1KxAfFkF6CRvCfD3VrBg4VeNROys7PRyQwaU&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3186,6 +3274,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Monday Evening Hike in Phoenixville",
+      "date": "2027-01-18",
+      "time": "6:30 PM",
+      "dateText": "Monday, January 18, 2027 | 6:30 PM",
+      "dateISO": "2027-01-18T18:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Phoenixville, PA",
+      "online": false,
+      "distanceMi": 90.3,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcaH2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000Wpc7aYAB&d=%2Fa%2FUN000008EgKX%2F_YL.T2N1KxAfFkF6CRvCfD3VrBg4VeNROys7PRyQwaU&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Boston Family Outings Committee Leader Meeting",
       "date": "2027-01-18",
       "time": "8:00 PM",
@@ -3447,7 +3557,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCfp2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011ipnJYAQ&d=%2Fa%2FVX000003xFe1%2FG1yDZt27oCR8LCaERX1zD2Pc3271BigvKed8C7iySsg&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Winter Camping & Hiking in the Catskills Where the Snow is Best",
@@ -3604,6 +3714,28 @@
       "openForRegistration": true
     },
     {
+      "title": "French Creek Sunday Morning 10 at 10 Hike",
+      "date": "2027-01-24",
+      "time": "10:00 AM",
+      "dateText": "Sunday, January 24, 2027 | 10:00 AM",
+      "dateISO": "2027-01-24T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Elverson, PA",
+      "online": false,
+      "distanceMi": 102.8,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcVR2A0",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010IFzOYAW&d=%2Fa%2FVX000003tYDp%2Flgmd_zwTrDkZ2RRIzON0BLjAgpgEVkWdp1F7iVMZVV8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "URBAN WALK: Brooklyn Bridge Crossing - New Members Welcome!",
       "date": "2027-01-24",
       "time": "11:00 AM",
@@ -3623,6 +3755,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXPJ2A4",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Monday Evening Hike in Phoenixville",
+      "date": "2027-01-25",
+      "time": "6:30 PM",
+      "dateText": "Monday, January 25, 2027 | 6:30 PM",
+      "dateISO": "2027-01-25T18:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Phoenixville, PA",
+      "online": false,
+      "distanceMi": 90.3,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ncbt2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000Wpc7aYAB&d=%2Fa%2FUN000008EgKX%2F_YL.T2N1KxAfFkF6CRvCfD3VrBg4VeNROys7PRyQwaU&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3997,6 +4151,28 @@
       "chapterName": "Adventure Travel",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX00000101Rl2AI",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000eMnnuYAC&d=%2Fa%2FVX000002hA4b%2FhMoGMmlkhaxmDPjbBM63oMITWZNBGVFlsBYpYzNfV8I&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "French Creek Sunday Morning 10 at 10 Hike",
+      "date": "2027-01-31",
+      "time": "10:00 AM",
+      "dateText": "Sunday, January 31, 2027 | 10:00 AM",
+      "dateISO": "2027-01-31T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jay Gross"
+      ],
+      "location": "Elverson, PA",
+      "online": false,
+      "distanceMi": 102.8,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcX32AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010IFzOYAW&d=%2Fa%2FVX000003tYDp%2Flgmd_zwTrDkZ2RRIzON0BLjAgpgEVkWdp1F7iVMZVV8&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
