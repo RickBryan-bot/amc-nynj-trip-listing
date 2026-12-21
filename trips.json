@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T03:18:20.183Z",
+  "fetchedAt": "2026-12-21T11:24:04.550Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,30 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 299,
+  "count": 298,
   "trips": [
-    {
-      "title": "Goodnight 2026 (Car Campout and Bikepacking)",
-      "date": "2026-12-20",
-      "time": "3:00 PM",
-      "dateText": "Sunday, December 20, 2026 | 3:00 PM",
-      "dateISO": "2026-12-20T15:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "David Winslow"
-      ],
-      "location": "Chesterfield, MA",
-      "online": false,
-      "distanceMi": 126.6,
-      "chapter": "0015000001Sg05xAAB",
-      "chapterName": "Western Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMYj2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013oUdPYAU&d=%2Fa%2FVX00000411hJ%2F9ZXBrowmQ5LUk8t1QRau9_4eIOdqZiR4nYLxts59NbI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
     {
       "title": "EXPLORE YOUR INNER WINTER HIKER (TRACK I): Quabbin Park & Winsor Dam Hike",
       "date": "2026-12-21",
@@ -444,7 +422,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Naturalist Program",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Judith Watson"
       ],
