@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T15:23:21.663Z",
+  "fetchedAt": "2026-12-23T20:59:09.807Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 300,
+  "count": 304,
   "trips": [
     {
       "title": "Valley Forge Park Trail Maintenance",
@@ -414,6 +414,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Blue Hills \"Peak Bagging\" Hike, Blue Hills Reservation, Milton/Canton",
+      "date": "2026-12-26",
+      "time": "10:00 AM",
+      "dateText": "Saturday, December 26, 2026 | 10:00 AM",
+      "dateISO": "2026-12-26T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Marc Hurwitz"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.3,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NkzF2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014gAGNYA2&d=%2Fa%2FVX0000042gQf%2FaROei2bz_oL_ISIAdBugkPofliuczGqJBu_4e0UJnr8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Empanadas Galore in Jackson Heights: Phone Photo Walk End of the Year Gathering",
       "date": "2026-12-26",
       "time": "11:00 AM",
@@ -634,7 +656,7 @@
       "openForRegistration": true
     },
     {
-      "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #2",
+      "title": "SEM Tuesday Regular Winter Hiking Series in the Blue Hills #2",
       "date": "2026-12-29",
       "time": "10:00 AM",
       "dateText": "Tuesday, December 29, 2026 | 10:00 AM",
@@ -741,7 +763,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne4D2AS",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
@@ -1030,28 +1052,6 @@
       "openForRegistration": true
     },
     {
-      "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
-      "date": "2027-01-01",
-      "time": "9:00 AM",
-      "dateText": "Friday, January 1, 2027 | 9:00 AM",
-      "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Staff Activities",
-      "status": "Published",
-      "leaders": [
-        "Eileen Yin"
-      ],
-      "location": "New York, NY",
-      "online": false,
-      "distanceMi": 6,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
       "date": "2027-01-01",
       "time": "9:00 AM",
@@ -1071,6 +1071,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Staff Activities",
+      "status": "Published",
+      "leaders": [
+        "Eileen Yin"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 6,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2064,6 +2086,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Public Transportation Hike : Indian Hill Loop (Moderate)",
+      "date": "2027-01-09",
+      "time": "8:30 AM",
+      "dateText": "Saturday, January 9, 2027 | 8:30 AM",
+      "dateISO": "2027-01-09T08:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Staff Activities",
+      "status": "Published",
+      "leaders": [
+        "Mari Ishihara"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 0.8,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nl0r2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011AwjBYAS&d=%2Fa%2FVX000003wKEL%2FjRxPBVI9zIxzvoV.d27NSAc6S3idyUesPgIY2tHwxJM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Bradbury Mountain Winter Hike",
       "date": "2027-01-09",
       "time": "8:30 AM",
@@ -2358,7 +2402,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Trish Johnston"
       ],
@@ -2394,7 +2438,7 @@
       "openForRegistration": true
     },
     {
-      "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #4",
+      "title": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #4",
       "date": "2027-01-12",
       "time": "10:00 AM",
       "dateText": "Tuesday, January 12, 2027 | 10:00 AM",
@@ -3076,7 +3120,7 @@
       "openForRegistration": false
     },
     {
-      "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #5",
+      "title": "SEM Tuesday Regular  Winter Hiking Series in the Blue Hills #5",
       "date": "2027-01-19",
       "time": "10:00 AM",
       "dateText": "Tuesday, January 19, 2027 | 10:00 AM",
@@ -3139,6 +3183,28 @@
       "chapterName": "AMC-wide",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MYyX2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010Vy5sYAC&d=%2Fa%2FVX000003uI0X%2FGZZVyDSUc6ADNdf_zd40FLWHF5F_0.hPma3or5idFTI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "3rd Wednesday Social/Potluck/Speaker:  Wachusett & Sudbury Watersheds",
+      "date": "2027-01-20",
+      "time": "6:30 PM",
+      "dateText": "Wednesday, January 20, 2027 | 6:30 PM",
+      "dateISO": "2027-01-20T18:30:00-05:00",
+      "activityType": "Social",
+      "subType": "Local Socials",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Northborough, MA",
+      "online": false,
+      "distanceMi": 161.7,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NfUv2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014cXGMYA2&d=%2Fa%2FVX0000042aRh%2F9SEEFtbrOYt_0YxHAhoBKv82jwcqQN88BV0mivDclRc&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3653,28 +3719,6 @@
       "time": "10:00 AM",
       "dateText": "Friday, January 29, 2027 | 10:00 AM",
       "dateISO": "2027-01-29T10:00:00-05:00",
-      "activityType": "Skiing",
-      "subType": "Cross Country",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Charles Arsenault"
-      ],
-      "location": "Beaver Cove, ME",
-      "online": false,
-      "distanceMi": 401,
-      "chapter": "0015000001Sg069AAB",
-      "chapterName": "Worcester",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCkf2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011iLCXYA2&d=%2Fa%2FVX000003xFNt%2F2PeZ3SQjQCgmaNH5OIBYkwTCSoZZy5CCf_FXUJO6i8w&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Winter Lodge-to-Lodge Trip in Maine Wilderness",
-      "date": "2027-01-29",
-      "time": "10:00 AM",
-      "dateText": "Friday, January 29, 2027 | 10:00 AM",
-      "dateISO": "2027-01-29T10:00:00-05:00",
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
@@ -3689,6 +3733,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LTb72AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011Aww5YAC&d=%2Fa%2FVX000003wKJB%2FunRxjuHuU6apc9QDBmJysuH_AaEwMK5jpb0o69Hx4Yk&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Lodge-to-Lodge Trip in Maine Wilderness",
+      "date": "2027-01-29",
+      "time": "10:00 AM",
+      "dateText": "Friday, January 29, 2027 | 10:00 AM",
+      "dateISO": "2027-01-29T10:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Cross Country",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Charles Arsenault"
+      ],
+      "location": "Beaver Cove, ME",
+      "online": false,
+      "distanceMi": 401,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCkf2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011iLCXYA2&d=%2Fa%2FVX000003xFNt%2F2PeZ3SQjQCgmaNH5OIBYkwTCSoZZy5CCf_FXUJO6i8w&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -4198,6 +4264,28 @@
       "openForRegistration": true
     },
     {
+      "title": "20's 30's Killington Winter Weekend 2027",
+      "date": "2027-02-12",
+      "time": "5:00 PM",
+      "dateText": "Friday, February 12, 2027 | 5:00 PM",
+      "dateISO": "2027-02-12T17:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Local Socials",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "John Power"
+      ],
+      "location": "Killington, VT",
+      "online": false,
+      "distanceMi": 207.8,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NdUj2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000gIwbdYAC&d=%2Fa%2FUN000009RFfJ%2FkLZzSOr0PQ.En8yNzyWhw79WtlmxHcc5WuvbQfa4n7w&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Cape Hikes - High Head, Truro",
       "date": "2027-02-13",
       "time": "9:45 AM",
@@ -4479,8 +4567,8 @@
       "distanceMi": 211.4,
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ngvd2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014co7WYAQ&d=%2Fa%2FVX0000042bKX%2FazoWnPn3hHpiyElJbVw6OIUE6vsOLzptIIztMs05SPE&oid=00D50000000cBTwEAM",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne7R2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bqWHYAY&d=%2Fa%2FVX0000042Y6c%2FBWj9AA7PN86hoMMHmzMP.CXvgdtEqEUpKrER5hgxd40&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -4501,8 +4589,8 @@
       "distanceMi": 211.4,
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne7R2AS",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bqWHYAY&d=%2Fa%2FVX0000042Y6c%2FBWj9AA7PN86hoMMHmzMP.CXvgdtEqEUpKrER5hgxd40&oid=00D50000000cBTwEAM",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ngvd2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014co7WYAQ&d=%2Fa%2FVX0000042bKX%2FazoWnPn3hHpiyElJbVw6OIUE6vsOLzptIIztMs05SPE&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
