@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T04:09:53.967Z",
+  "fetchedAt": "2026-12-23T15:23:21.663Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 295,
+  "count": 300,
   "trips": [
     {
       "title": "Valley Forge Park Trail Maintenance",
@@ -1030,28 +1030,6 @@
       "openForRegistration": true
     },
     {
-      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
-      "date": "2027-01-01",
-      "time": "9:00 AM",
-      "dateText": "Friday, January 1, 2027 | 9:00 AM",
-      "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Festivals & Celebrations",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Eileen Yin"
-      ],
-      "location": "Alpine, NJ",
-      "online": false,
-      "distanceMi": 15.7,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
       "date": "2027-01-01",
       "time": "9:00 AM",
@@ -1071,6 +1049,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Festivals & Celebrations",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Eileen Yin"
+      ],
+      "location": "Alpine, NJ",
+      "online": false,
+      "distanceMi": 15.7,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1137,6 +1137,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NdjF2AS",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014YWvcYAG&d=%2Fa%2FVX0000042R9t%2FyD6Bplq0gdWkIGDR696NKqbzHhM5cRrl81SkyYPFsNM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "New Year's Day hike in Guilford",
+      "date": "2027-01-01",
+      "time": "11:00 AM",
+      "dateText": "Friday, January 1, 2027 | 11:00 AM",
+      "dateISO": "2027-01-01T11:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Janet Kipphut Ainsworth"
+      ],
+      "location": "Guilford, CT",
+      "online": false,
+      "distanceMi": 75.2,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NhgP2AS",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -1940,7 +1962,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Anne Duggan"
       ],
@@ -2369,7 +2391,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRbd2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013BkmrYAC&d=%2Fa%2FVX000003zrNR%2F3vEGyG0s2zwhA2gIZWQuaX8GqTEWE9VH.ykHlhN4w3o&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "SEM Tuesday Morning Winter Hiking Series in the Blue Hills #4",
@@ -2391,7 +2413,29 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXQv2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013NQE5YAO&d=%2Fa%2FVX0000040CTV%2FEbN0XjYsgrf5kwF45riPoKcr3LGstj.FkVSnahi7dw4&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
+    },
+    {
+      "title": "Monocacy Trail hike and Bach At Noon Concert.",
+      "date": "2027-01-12",
+      "time": "10:30 AM",
+      "dateText": "Tuesday, January 12, 2027 | 10:30 AM",
+      "dateISO": "2027-01-12T10:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Local Walks",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Adrian Noble"
+      ],
+      "location": "Bethlehem, PA",
+      "online": false,
+      "distanceMi": 73.8,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NkG52AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000IBc7rYAD&d=%2Fa%2FUN000005N969%2FdSe3eSIlKbpQSoyR_oOQm6ELtkAOuhbfHUEUvGttU00&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
     },
     {
       "title": "Social Event at Indoor climbing gym - Hoboken",
@@ -3667,7 +3711,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NaGj2AK",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014GccqYAC&d=%2Fa%2FVX0000041vrZ%2F11QOMcIla04Bm3.4sP_dfg.kQkReGOGuXURgTZjU7xo&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Winter Backpacking Skills Workshop 2027",
@@ -4550,6 +4594,28 @@
       "openForRegistration": true
     },
     {
+      "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #10",
+      "date": "2027-02-23",
+      "time": "9:45 AM",
+      "dateText": "Tuesday, February 23, 2027 | 9:45 AM",
+      "dateISO": "2027-02-23T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Brian Gollub"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.3,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nk6R2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000136OAMYA2&d=%2Fa%2FVX000003zgLZ%2FxxrJcUWUCATV6R77iMOVkGwVbyddNv4k.hZxHZQbKac&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
       "title": "Gym Climbing at CRG Hadley",
       "date": "2027-02-24",
       "time": "6:00 PM",
@@ -4635,7 +4701,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nbr72AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014P3MXYA0&d=%2Fa%2FVX0000042BgD%2F27VcsE4vW2yCsb0ovtpFydpz2oZr39fft.4w.ensVg8&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "AMC Boston 20s and 30s - February 2027 Weekend trip to Sugarloaf!",
@@ -4812,6 +4878,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Cm572AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000qTNRYYA4&d=%2Fa%2FVX000003OfLF%2FLAdgEjAK_Ts1PR1k2iSAqG78y9ztLXcV6yMw3zUH4jg&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #12",
+      "date": "2027-03-09",
+      "time": "9:45 AM",
+      "dateText": "Tuesday, March 9, 2027 | 9:45 AM",
+      "dateISO": "2027-03-09T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Brian Gollub"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.3,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nk812AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000136OAMYA2&d=%2Fa%2FVX000003zgLZ%2FxxrJcUWUCATV6R77iMOVkGwVbyddNv4k.hZxHZQbKac&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Gym Climbing at CRG Hadley",
@@ -5713,6 +5801,28 @@
       "chapterName": "Adventure Travel",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX0000017AID2A2",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000l1LNWYA2&d=%2Fa%2FVX00000375yv%2FJN.I3UALe4X6n6ngo1uy73VTDs0bkC09MQB2PHsc9s4&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Map and Compass Skills Training. Novice to Wilderness navigator",
+      "date": "2027-06-19",
+      "time": "8:30 AM",
+      "dateText": "Saturday, June 19, 2027 | 8:30 AM",
+      "dateISO": "2027-06-19T08:30:00-05:00",
+      "activityType": "Outdoor Learning Experience",
+      "subType": "Outdoor Learning Experience",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jonah Sakwa-Novak"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 179.7,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nk4n2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000fUmSdYAK&d=%2Fa%2FVX000002lYcz%2FAjJN8aL34bYAAiftFmonEwuW0pF_pjLo3CquNmwolFg&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
