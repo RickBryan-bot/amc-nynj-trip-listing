@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T04:16:33.745Z",
+  "fetchedAt": "2026-12-24T15:17:16.579Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,8 +15,30 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 295,
+  "count": 298,
   "trips": [
+    {
+      "title": "Rockhopper on a Cold Sunny Holiday",
+      "date": "2026-12-25",
+      "time": "9:00 AM",
+      "dateText": "Friday, December 25, 2026 | 9:00 AM",
+      "dateISO": "2026-12-25T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Annette Sheldon"
+      ],
+      "location": "Lambertville, NJ",
+      "online": false,
+      "distanceMi": 56.3,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NlvJ2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014j1oLYAQ&d=%2Fa%2FVX0000042km1%2FWJ8Srv1G2SMPPugUuVRWIhRkriBcZXsYe8NfmziYLCY&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
     {
       "title": "Bull Hill Full Loop + Optional Undercliff Trail (Moderate)",
       "date": "2026-12-25",
@@ -502,6 +524,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Lake Skannatati 7.5 miles 9:00 a.m. (Moderate)",
+      "date": "2026-12-30",
+      "time": "9:00 AM",
+      "dateText": "Wednesday, December 30, 2026 | 9:00 AM",
+      "dateISO": "2026-12-30T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Rolande Hodel"
+      ],
+      "location": "Tuxedo, NY",
+      "online": false,
+      "distanceMi": 33.1,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nm8D2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014jvgtYAA&d=%2Fa%2FVX0000042lyD%2FG50n9DDvyPYzcFWEbyjui1b4nj_cMDqNUFlgcsWd7tM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Back to the Giant Stairs (Moderate)",
       "date": "2026-12-30",
       "time": "9:45 AM",
@@ -832,28 +876,6 @@
       "openForRegistration": true
     },
     {
-      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
-      "date": "2027-01-01",
-      "time": "9:00 AM",
-      "dateText": "Friday, January 1, 2027 | 9:00 AM",
-      "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Festivals & Celebrations",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Eileen Yin"
-      ],
-      "location": "Alpine, NJ",
-      "online": false,
-      "distanceMi": 15.7,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
       "date": "2027-01-01",
       "time": "9:00 AM",
@@ -873,6 +895,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Festivals & Celebrations",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Eileen Yin"
+      ],
+      "location": "Alpine, NJ",
+      "online": false,
+      "distanceMi": 15.7,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1126,7 +1170,7 @@
       "activityType": "Backpacking",
       "subType": "Backpacking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Brian Finkle"
       ],
@@ -1192,7 +1236,7 @@
       "activityType": "Skiing",
       "subType": "Backcountry",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Ronaldo Gonzalez"
       ],
@@ -2083,6 +2127,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NcSD2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000010IFzOYAW&d=%2Fa%2FVX000003tYDp%2Flgmd_zwTrDkZ2RRIzON0BLjAgpgEVkWdp1F7iVMZVV8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Cape Hikes - Monks Park/Little Bay Conservation - Monument Beach, Bourne, MA",
+      "date": "2027-01-10",
+      "time": "12:45 PM",
+      "dateText": "Sunday, January 10, 2027 | 12:45 PM",
+      "dateISO": "2027-01-10T12:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Sandra Alisch"
+      ],
+      "location": "Monument Beach (Bourne), MA",
+      "online": false,
+      "distanceMi": 175.9,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nlld2AC",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
