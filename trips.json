@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T15:17:16.579Z",
+  "fetchedAt": "2026-12-24T20:57:54.225Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 298,
+  "count": 299,
   "trips": [
     {
       "title": "Rockhopper on a Cold Sunny Holiday",
@@ -150,28 +150,6 @@
       "openForRegistration": false
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W4TT",
-      "date": "2026-12-26",
-      "time": "9:45 AM",
-      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
-      "dateISO": "2026-12-26T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRTZ2A4",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": false
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W3TT",
       "date": "2026-12-26",
       "time": "9:45 AM",
@@ -192,6 +170,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W4TT",
+      "date": "2026-12-26",
+      "time": "9:45 AM",
+      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
+      "dateISO": "2026-12-26T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRTZ2A4",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": false
     },
     {
       "title": "Blue Hills \"Peak Bagging\" Hike, Blue Hills Reservation, Milton/Canton",
@@ -356,7 +356,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Patricia Woodruff"
       ],
@@ -568,28 +568,6 @@
       "openForRegistration": true
     },
     {
-      "title": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
-      "date": "2026-12-30",
-      "time": "9:45 AM",
-      "dateText": "Wednesday, December 30, 2026 | 9:45 AM",
-      "dateISO": "2026-12-30T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "MA",
-      "online": false,
-      "distanceMi": 179.3,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne4D2AS",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
       "date": "2026-12-30",
       "time": "9:45 AM",
@@ -608,6 +586,28 @@
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYd72AG",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
+      "date": "2026-12-30",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 30, 2026 | 9:45 AM",
+      "dateISO": "2026-12-30T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "MA",
+      "online": false,
+      "distanceMi": 179.3,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne4D2AS",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
@@ -2039,7 +2039,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NMgn2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012kY9wYAE&d=%2Fa%2FVX000003z4Ef%2FK4cUUI8CfCahjgthk3.ompPwrWcgZKLuO_z067lydbE&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Climb of Windham High Peak in the Catskills (Moderate)",
@@ -2142,13 +2142,13 @@
       "leaders": [
         "Sandra Alisch"
       ],
-      "location": "Monument Beach (Bourne), MA",
+      "location": "Bourne, MA",
       "online": false,
-      "distanceMi": 175.9,
+      "distanceMi": 185.9,
       "chapter": "0015000001Sg06DAAR",
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nlld2AC",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014kV9JYAU&d=%2Fa%2FVX0000042n7B%2Fqq5EBJdCxn6lzchyxTkgoYXntpMwKCtkqqYWA3AjYfo&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2702,6 +2702,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Hike the Bay Circuit Trail in Ipswich",
+      "date": "2027-01-17",
+      "time": "All Day",
+      "dateText": "Sunday, January 17, 2027 | All Day",
+      "dateISO": "2027-01-17T00:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Jess Halvorsen"
+      ],
+      "location": "Ipswich, MA",
+      "online": false,
+      "distanceMi": 208.6,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nazt2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014k0woYAA&d=%2Fa%2FVX0000042m7t%2Fyz7GVA5VEHCmuRtbkbMl8hMJkB80gGS7u77yBwJmSpM&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "20s/30s Hike: 4.3-Mile Hike in Valley Forge National Historical Park",
       "date": "2027-01-17",
       "time": "9:30 AM",
@@ -2898,6 +2920,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYWf2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000141FBvYAM&d=%2Fa%2FVX0000041QFt%2Fl4ESqa_BPYQsj6XlA..poJIat5sZv1G_p7V_HjutXVU&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "Winter Hiking on Mt. Abraham, a Vermont 4,000-footer",
+      "date": "2027-01-19",
+      "time": "9:00 AM",
+      "dateText": "Tuesday, January 19, 2027",
+      "dateISO": "2027-01-19T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Hiroko Hardebeck"
+      ],
+      "location": "Lincoln, VT",
+      "online": false,
+      "distanceMi": 236.5,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nl7J2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014kAGAYA2&d=%2Fa%2FVX0000042mMP%2FqXQOQx0QGY3D1Ue97zqpUgJrunwkjPMakYq8uPgaCq8&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Fitness Hike – Noon Hill & Shattuck Reservation",
@@ -4437,28 +4481,6 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne7R2AS",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bqWHYAY&d=%2Fa%2FVX0000042Y6c%2FBWj9AA7PN86hoMMHmzMP.CXvgdtEqEUpKrER5hgxd40&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Crane Beach and Sand Dunes, Ipswich",
-      "date": "2027-02-20",
-      "time": "11:00 AM",
-      "dateText": "Saturday, February 20, 2027 | 11:00 AM",
-      "dateISO": "2027-02-20T11:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Brian Connolly"
-      ],
-      "location": "Ipswich, MA",
-      "online": false,
-      "distanceMi": 211.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ngvd2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014co7WYAQ&d=%2Fa%2FVX0000042bKX%2FazoWnPn3hHpiyElJbVw6OIUE6vsOLzptIIztMs05SPE&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
