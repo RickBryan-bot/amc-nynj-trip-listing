@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T11:21:09.490Z",
+  "fetchedAt": "2026-12-25T18:08:01.751Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 300,
+  "count": 302,
   "trips": [
     {
       "title": "Rockhopper on a Cold Sunny Holiday",
@@ -202,7 +202,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Marc Hurwitz"
       ],
@@ -389,6 +389,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NU6T2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000NZr2bYAD&d=%2Fa%2FUN000006Sz1t%2FvFuZ3baesuaEr0T4czWXqeUSfXOlLkxXZwaQEikghw0&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Kakiat to Pine Meadow Lake Hike 9 miles (Strenuous)",
+      "date": "2026-12-29",
+      "time": "8:45 AM",
+      "dateText": "Tuesday, December 29, 2026 | 8:45 AM",
+      "dateISO": "2026-12-29T08:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Anastasia Tavarez"
+      ],
+      "location": "Montebello, NY",
+      "online": false,
+      "distanceMi": 27.2,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nmhh2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014m4w9YAA&d=%2Fa%2FVX0000042pVZ%2FklSw42dul4pvlVIpXyFiPMdLYdkylGd3EeCU2yDt_4w&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -898,28 +920,6 @@
       "openForRegistration": true
     },
     {
-      "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
-      "date": "2027-01-01",
-      "time": "9:00 AM",
-      "dateText": "Friday, January 1, 2027 | 9:00 AM",
-      "dateISO": "2027-01-01T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Staff Activities",
-      "status": "Published",
-      "leaders": [
-        "Eileen Yin"
-      ],
-      "location": "New York, NY",
-      "online": false,
-      "distanceMi": 6,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "FIRST DAY HIKES at State Line Lookout, Palisades Interstate Park",
       "date": "2027-01-01",
       "time": "9:00 AM",
@@ -939,6 +939,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NUMb2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013Zdp3YAC&d=%2Fa%2FVX0000040Zhp%2FgBxXQ04eIz5F_P8zd.lqxPqC_.1ss8ABcypVV5Sqq_k&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "CONCRETE TO TRAILS: First Day Hikes at State Line Lookout",
+      "date": "2027-01-01",
+      "time": "9:00 AM",
+      "dateText": "Friday, January 1, 2027 | 9:00 AM",
+      "dateISO": "2027-01-01T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Staff Activities",
+      "status": "Published",
+      "leaders": [
+        "Eileen Yin"
+      ],
+      "location": "New York, NY",
+      "online": false,
+      "distanceMi": 6,
+      "chapter": "0015000001Sg064AAB",
+      "chapterName": "New York–North Jersey",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NV2X2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013dFZnYAM&d=%2Fa%2FVX0000040gMj%2FG3VFeeXZXWgFSuGJCOZMqUIR3QowDjjiMFcHck6eUBI&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1841,6 +1863,28 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NZxN2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014CeWkYAK&d=%2Fa%2FVX0000041qyL%2FqeLYI1MbXRdK4sE8JGBLuQJz3ndN6uhhAae1552EXK4&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "(20s/30s/40s) Friday Sunrise from Mt. Sugarloaf",
+      "date": "2027-01-08",
+      "time": "6:15 AM",
+      "dateText": "Friday, January 8, 2027 | 6:15 AM",
+      "dateISO": "2027-01-08T06:15:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Hew Hart"
+      ],
+      "location": "Deerfield, MA",
+      "online": false,
+      "distanceMi": 137.5,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nmcr2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000ykHmYYAU&d=%2Fa%2FVX000003ozmX%2F6eydfmkSk3kA1.SEsXoGTrkbng2j15eb6G4xe3QL6zM&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -5746,7 +5790,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Steven Ciras"
       ],
