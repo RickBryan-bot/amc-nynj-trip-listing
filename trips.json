@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T18:08:01.751Z",
+  "fetchedAt": "2026-12-25T23:38:55.559Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 302,
+  "count": 307,
   "trips": [
     {
       "title": "Rockhopper on a Cold Sunny Holiday",
@@ -150,28 +150,6 @@
       "openForRegistration": false
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W4TT",
-      "date": "2026-12-26",
-      "time": "9:45 AM",
-      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
-      "dateISO": "2026-12-26T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Bob Vogel"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRTZ2A4",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": false
-    },
-    {
       "title": "Winter Trail Trace the Blue Hills - W3TT",
       "date": "2026-12-26",
       "time": "9:45 AM",
@@ -191,6 +169,28 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W4TT",
+      "date": "2026-12-26",
+      "time": "9:45 AM",
+      "dateText": "Saturday, December 26, 2026 | 9:45 AM",
+      "dateISO": "2026-12-26T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Bob Vogel"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRTZ2A4",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": false
     },
     {
@@ -257,28 +257,6 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nl452AC",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
-      "title": "Explore the High Reservoir Section of the Fells",
-      "date": "2026-12-26",
-      "time": "1:30 PM",
-      "dateText": "Saturday, December 26, 2026 | 1:30 PM",
-      "dateISO": "2026-12-26T13:30:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Thurman Smith"
-      ],
-      "location": "Medford, MA",
-      "online": false,
-      "distanceMi": 188.8,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NdHp2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014W3paYAC&d=%2Fa%2FVX0000042MLV%2F9s03MP_nIJ9y8hpTr15GKgTGcBqvoFcC8Gjqt1QwNu4&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -612,28 +590,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Winter Trail Trace the Blue Hills - W4TT",
-      "date": "2026-12-30",
-      "time": "9:45 AM",
-      "dateText": "Wednesday, December 30, 2026",
-      "dateISO": "2026-12-30T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "William Doherty"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 180.4,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYd72AG",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
       "title": "W3TT - Winter Trail Trace the Blue Hills 3 hour hike",
       "date": "2026-12-30",
       "time": "9:45 AM",
@@ -652,6 +608,28 @@
       "chapter": "0015000001Sg061AAB",
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne4D2AS",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Trail Trace the Blue Hills - W4TT",
+      "date": "2026-12-30",
+      "time": "9:45 AM",
+      "dateText": "Wednesday, December 30, 2026",
+      "dateISO": "2026-12-30T09:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "William Doherty"
+      ],
+      "location": "Milton, MA",
+      "online": false,
+      "distanceMi": 180.4,
+      "chapter": "0015000001Sg061AAB",
+      "chapterName": "Boston",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYd72AG",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
@@ -1184,6 +1162,28 @@
       "openForRegistration": true
     },
     {
+      "title": "(20s/30s/40s) Mt. Grace",
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "dateText": "Saturday, January 2, 2027 | 10:00 AM",
+      "dateISO": "2027-01-02T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Ethan Guertin"
+      ],
+      "location": "Warwick, MA",
+      "online": false,
+      "distanceMi": 156.8,
+      "chapter": "0015000001Sg05xAAB",
+      "chapterName": "Western Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nmkv2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014mL49YAE&d=%2Fa%2FVX0000042pov%2FlBZfOJhYeP8eGkxUiVLPuGDsjNMiCDzdycGoZm.I98U&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Valley Forge Saturday Afternoon Hike",
       "date": "2027-01-02",
       "time": "1:00 PM",
@@ -1646,6 +1646,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Hike the Boroughs - Boroughs Loop Trail (BLT5)",
+      "date": "2027-01-07",
+      "time": "9:30 AM",
+      "dateText": "Thursday, January 7, 2027",
+      "dateISO": "2027-01-07T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Northborough, MA",
+      "online": false,
+      "distanceMi": 163.2,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmUn2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014lxLBYAY&d=%2Fa%2FVX0000042ozJ%2FfFCbZmRLK_alNa98y44D0lYlozRLlmagosWIBOJcd_I&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Hiking Schooley's Mountain Park - Long Valley, NJ",
       "date": "2027-01-07",
       "time": "9:45 AM",
@@ -1778,13 +1800,13 @@
       "openForRegistration": true
     },
     {
-      "title": "(20s/30s/40s) Weekly Winter Social - Board Game Night! Highlights",
+      "title": "(20s/30s/40s) Weekly Winter Social - Board Game Night!",
       "date": "2027-01-07",
       "time": "6:00 PM",
       "dateText": "Thursday, January 7, 2027 | 6:00 PM",
       "dateISO": "2027-01-07T18:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
+      "activityType": "Social",
+      "subType": "Local Socials",
       "programType": "Volunteer Led",
       "status": "Published",
       "leaders": [
@@ -2127,6 +2149,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NPmj2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00001326iEYAQ&d=%2Fa%2FVX000003zZ7B%2FszmF5lrzevEdo2r5YJnD0d4DGJsE9Yhl98focL7YEJI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Hike the Boroughs - Boroughs Loop Trail (BLT6)",
+      "date": "2027-01-10",
+      "time": "9:30 AM",
+      "dateText": "Sunday, January 10, 2027",
+      "dateISO": "2027-01-10T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Northborough, MA",
+      "online": false,
+      "distanceMi": 163.3,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmWP2A0",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014ltEPYAY&d=%2Fa%2FVX0000042p49%2FPhXl1.53eg7ESenGaXXbqZgBrMPh5NQvmYejsJ876NE&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2831,6 +2875,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NY3d2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013xmZSYAY&d=%2Fa%2FVX0000041JG1%2Fiw34yom_J5CbrrpbDCvt6l5G3lBdtrpjIEaK8bVN2Lg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Hike the Boroughs - Mt Pisgah, Northboro (P1)",
+      "date": "2027-01-17",
+      "time": "9:30 AM",
+      "dateText": "Sunday, January 17, 2027",
+      "dateISO": "2027-01-17T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Northborough, MA",
+      "online": false,
+      "distanceMi": 161.9,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmY12AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014lpViYAI&d=%2Fa%2FVX0000042pCD%2FQcs9m8AZ3KPX0U3fqsTOVja8eSiLhg9vTrq6XtfYBtk&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -4242,6 +4308,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Hike the Boroughs - Boroughs Loop Trail (BLT1)",
+      "date": "2027-02-11",
+      "time": "9:30 AM",
+      "dateText": "Thursday, February 11, 2027",
+      "dateISO": "2027-02-11T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Hudson, MA",
+      "online": false,
+      "distanceMi": 169.8,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmZd2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014lyh3YAA&d=%2Fa%2FVX0000042pH3%2Fpsrt8P583WDSIJRUIYhWsbZLN0ni_epA8nHeibqVcZs&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Boston Ski - Mont Orford Quebec Winter Sports Weekend Jouvence 2027",
       "date": "2027-02-12",
       "time": "4:00 PM",
@@ -4283,6 +4371,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NdUj2AK",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000gIwbdYAC&d=%2Fa%2FUN000009RFfJ%2FkLZzSOr0PQ.En8yNzyWhw79WtlmxHcc5WuvbQfa4n7w&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Hike the Boroughs - Westboro Charm Bracelet (WCB1)",
+      "date": "2027-02-13",
+      "time": "9:30 AM",
+      "dateText": "Saturday, February 13, 2027",
+      "dateISO": "2027-02-13T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Westborough, MA",
+      "online": false,
+      "distanceMi": 158.6,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmbF2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014lytxYAA&d=%2Fa%2FVX0000042pLt%2FFsCc6Ii0MuyeAdJucw_pgS3b8hTHPGBBatzgYw6VeUc&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
