@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T03:56:36.873Z",
+  "fetchedAt": "2026-12-26T10:47:24.546Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -147,7 +147,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NRVB2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013FKnNYAW&d=%2Fa%2FVX000003zxhN%2FJM95U5KIT18W3L.300tXqpYf0q7zvjmEoGJO60OY8pY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Blue Hills \"Peak Bagging\" Hike, Blue Hills Reservation, Milton/Canton",
@@ -1731,7 +1731,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NIwX2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000g59vLYAQ&d=%2Fa%2FUN000009PazB%2FQYEkQDaLeQLOZnzbTIcerRR08Fe4.pnJwYAqiZwGqm8&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Quabbin Reservoir – Gate 35 – The Crypt – afternoon hike and evening viewing of the Night Sky",
