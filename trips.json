@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:51:21.108Z",
+  "fetchedAt": "2026-12-27T17:39:27.480Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 307,
+  "count": 312,
   "trips": [
     {
       "title": "Ponkapoag East hike - Randolph",
@@ -257,7 +257,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQ7h2AG",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "(20s/30s/40s) Weekly Winter Social - Board Game Night!",
@@ -1038,7 +1038,7 @@
       "activityType": "Backpacking",
       "subType": "Backpacking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Brian Finkle"
       ],
@@ -1866,6 +1866,28 @@
       "openForRegistration": true
     },
     {
+      "title": "20s & 30s Wachusett Ski & Snowboard Trip",
+      "date": "2027-01-09",
+      "time": "8:00 AM",
+      "dateText": "Saturday, January 9, 2027 | 8:00 AM",
+      "dateISO": "2027-01-09T08:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Alpine/Lift Service",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Lauren Buchholz"
+      ],
+      "location": "Princeton, MA",
+      "online": false,
+      "distanceMi": 159,
+      "chapter": "0015000001Sg066AAB",
+      "chapterName": "Narragansett",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nd3J2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014TRd7YAG&d=%2Fa%2FVX0000042HaL%2F5I7n1UEgjwMxA0SQDyGUATAsBvUlkeBvAkMYHihL0Wg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Public Transportation Hike : Indian Hill Loop (Moderate)",
       "date": "2027-01-09",
       "time": "8:30 AM",
@@ -2020,6 +2042,28 @@
       "openForRegistration": true
     },
     {
+      "title": "20s/30s Otis Ridge Night Ski!",
+      "date": "2027-01-09",
+      "time": "3:30 PM",
+      "dateText": "Saturday, January 9, 2027 | 3:30 PM",
+      "dateISO": "2027-01-09T15:30:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Alpine/Lift Service",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Conrad Ward"
+      ],
+      "location": "Otis, MA",
+      "online": false,
+      "distanceMi": 108.9,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NSUT2A4",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013MwkfYAC&d=%2Fa%2FVX0000040BIv%2FP6g_xIQqCFdUlY4jxO4UM5ShovXtStg7QiuXUs9rxX8&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Climb of Windham High Peak in the Catskills (Moderate)",
       "date": "2027-01-10",
       "time": "All Day",
@@ -2042,28 +2086,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Hike the Boroughs - Boroughs Loop Trail (BLT6)",
-      "date": "2027-01-10",
-      "time": "9:30 AM",
-      "dateText": "Sunday, January 10, 2027",
-      "dateISO": "2027-01-10T09:30:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Joe Massery"
-      ],
-      "location": "Northborough, MA",
-      "online": false,
-      "distanceMi": 163.3,
-      "chapter": "0015000001Sg069AAB",
-      "chapterName": "Worcester",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmWP2A0",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014ltEPYAY&d=%2Fa%2FVX0000042p49%2FPhXl1.53eg7ESenGaXXbqZgBrMPh5NQvmYejsJ876NE&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Explore Your Inner Winter Hiker-Bearsden. Track 1 hike",
       "date": "2027-01-10",
       "time": "9:30 AM",
@@ -2083,6 +2105,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N8qj2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011J17QYAS&d=%2Fa%2FVX000003wZoT%2Fte7ng52sO_lIrA3BWprfZOF8J3cMQddzZQsSus0WShY&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Hike the Boroughs - Boroughs Loop Trail (BLT6)",
+      "date": "2027-01-10",
+      "time": "9:30 AM",
+      "dateText": "Sunday, January 10, 2027",
+      "dateISO": "2027-01-10T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Joe Massery"
+      ],
+      "location": "Northborough, MA",
+      "online": false,
+      "distanceMi": 163.3,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmWP2A0",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014ltEPYAY&d=%2Fa%2FVX0000042p49%2FPhXl1.53eg7ESenGaXXbqZgBrMPh5NQvmYejsJ876NE&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2524,6 +2568,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Mhtl2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000ZxysAYAR&d=%2Fa%2FUN000008lOgb%2FLotOhVZhvXXB44GvwSA6kB8WzQQUynPrr5y8NPW6FnU&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
+      "date": "2027-01-15",
+      "time": "5:45 AM",
+      "dateText": "Friday, January 15, 2027",
+      "dateISO": "2027-01-15T05:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Patricia Lambert"
+      ],
+      "location": "Westborough, MA",
+      "online": false,
+      "distanceMi": 163.6,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnU52AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000aV9NOYA0&d=%2Fa%2FUN000008qKfZ%2FA2DYrX.vZUqShLxzd7pWMHL_k5SzBLqQ_LN6jjWFUeY&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "AMC Boston 20s and 30s - Weekend Trip to Orford",
@@ -3010,28 +3076,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Fitness Hike – Noon Hill & Shattuck Reservation",
-      "date": "2027-01-19",
-      "time": "9:00 AM",
-      "dateText": "Tuesday, January 19, 2027 | 9:00 AM",
-      "dateISO": "2027-01-19T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Lawrence Petrone"
-      ],
-      "location": "Medfield, MA",
-      "online": false,
-      "distanceMi": 168.4,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NVvN2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013ktYkYAI&d=%2Fa%2FVX0000040vbt%2FuiAmn_U1dTsU9A4GVNt2trLzYTpG00_1aomjLAOQlwM&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
       "title": "Winter Hiking on Mt. Abraham, a Vermont 4,000-footer",
       "date": "2027-01-19",
       "time": "9:00 AM",
@@ -3051,6 +3095,28 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nl7J2AS",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014kAGAYA2&d=%2Fa%2FVX0000042mMP%2FqXQOQx0QGY3D1Ue97zqpUgJrunwkjPMakYq8uPgaCq8&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
+    },
+    {
+      "title": "Fitness Hike – Noon Hill & Shattuck Reservation",
+      "date": "2027-01-19",
+      "time": "9:00 AM",
+      "dateText": "Tuesday, January 19, 2027 | 9:00 AM",
+      "dateISO": "2027-01-19T09:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Lawrence Petrone"
+      ],
+      "location": "Medfield, MA",
+      "online": false,
+      "distanceMi": 168.4,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NVvN2AW",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013ktYkYAI&d=%2Fa%2FVX0000040vbt%2FuiAmn_U1dTsU9A4GVNt2trLzYTpG00_1aomjLAOQlwM&oid=00D50000000cBTwEAM",
       "openForRegistration": false
     },
     {
@@ -3294,6 +3360,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCfp2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011ipnJYAQ&d=%2Fa%2FVX000003xFe1%2FG1yDZt27oCR8LCaERX1zD2Pc3271BigvKed8C7iySsg&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
+      "date": "2027-01-22",
+      "time": "5:45 AM",
+      "dateText": "Friday, January 22, 2027",
+      "dateISO": "2027-01-22T05:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Patricia Lambert"
+      ],
+      "location": "Westborough, MA",
+      "online": false,
+      "distanceMi": 163.6,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnVh2AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000aV9NOYA0&d=%2Fa%2FUN000008qKfZ%2FA2DYrX.vZUqShLxzd7pWMHL_k5SzBLqQ_LN6jjWFUeY&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "Winter Camping & Hiking in the Catskills Where the Snow is Best",
@@ -3690,6 +3778,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Fatp2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000tHjNdYAK&d=%2Fa%2FVX000003XTkf%2FyRYjzd6XKnJs12RIs.qv_OAClzWfSP5dYf9DhKUhVRo&oid=00D50000000cBTwEAM",
       "openForRegistration": true
+    },
+    {
+      "title": "January Early Morning Fitness Hike - Cedar Hill/Sawink Farm",
+      "date": "2027-01-29",
+      "time": "5:45 AM",
+      "dateText": "Friday, January 29, 2027",
+      "dateISO": "2027-01-29T05:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Patricia Lambert"
+      ],
+      "location": "Westborough, MA",
+      "online": false,
+      "distanceMi": 163.6,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnXJ2A0",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000aV9NOYA0&d=%2Fa%2FUN000008qKfZ%2FA2DYrX.vZUqShLxzd7pWMHL_k5SzBLqQ_LN6jjWFUeY&oid=00D50000000cBTwEAM",
+      "openForRegistration": false
     },
     {
       "title": "AMC President's Society Medawisla Winter Weekend",
