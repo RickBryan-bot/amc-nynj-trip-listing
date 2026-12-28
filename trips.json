@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T04:00:00.195Z",
+  "fetchedAt": "2026-12-28T12:53:39.855Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 313,
+  "count": 315,
   "trips": [
     {
       "title": "Kakiat to Pine Meadow Lake Hike 9 miles (Strenuous)",
@@ -873,6 +873,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NmzR2AS",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014n6cXYAQ&d=%2Fa%2FVX0000042rSX%2FuKocsr4JDj_uKKCpVkXLjwTh70_g8aj2H_3ZNxOv7pU&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Hike, Seth Low Pierrepont State Park, etc., Ridgefield",
+      "date": "2027-01-02",
+      "time": "10:00 AM",
+      "dateText": "Saturday, January 2, 2027 | 10:00 AM",
+      "dateISO": "2027-01-02T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Thomas Ebersold"
+      ],
+      "location": "Ridgefield, CT",
+      "online": false,
+      "distanceMi": 45.3,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnvV2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014pJKMYA2&d=%2Fa%2FVX0000042v1V%2FB1PZPHjixoB5olkpR2FKisWCG7o9DvDbPnR0S8MwYFM&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -2964,6 +2986,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001HENl2AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000uwacLYAQ&d=%2Fa%2FVX000003cxIH%2FqtIm2364rKDQv2Z6MZHITGdRgnFzqTYd_BNVKeJHeio&oid=00D50000000cBTwEAM",
       "openForRegistration": false
+    },
+    {
+      "title": "Talcott Mtn, Simsbury, CT (B2B)",
+      "date": "2027-01-18",
+      "time": "9:15 AM",
+      "dateText": "Monday, January 18, 2027 | 9:15 AM",
+      "dateISO": "2027-01-18T09:15:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Lisa Nabulsi"
+      ],
+      "location": "Bloomfield, CT",
+      "online": false,
+      "distanceMi": 97.8,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnYv2AK",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
     },
     {
       "title": "Hidden Philly Parks and Gardens -- 8 - 10 miles Urban Hike",
