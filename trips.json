@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:22:43.816Z",
+  "fetchedAt": "2026-12-29T11:52:33.313Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,7 +15,7 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 330,
+  "count": 331,
   "trips": [
     {
       "title": "Kakiat to Pine Meadow Lake Hike 9 miles (Strenuous)",
@@ -257,7 +257,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne4D2AS",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
@@ -282,28 +282,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Tyler State Park Hike",
-      "date": "2026-12-30",
-      "time": "10:00 AM",
-      "dateText": "Wednesday, December 30, 2026 | 10:00 AM",
-      "dateISO": "2026-12-30T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Dave Hoke"
-      ],
-      "location": "Richboro, PA",
-      "online": false,
-      "distanceMi": 63.5,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne0z2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bGSnYAM&d=%2Fa%2FVX0000042X5d%2FynPoGIGJHE68tg31dOdL.Ae2FHAXLgbA9wNsMY3s0ec&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Milford to Frenchtown",
       "date": "2026-12-30",
       "time": "10:00 AM",
@@ -323,6 +301,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NdGD2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014VaSiYAK&d=%2Fa%2FVX0000042MYP%2Fn8sTgid9bdHnTc2_FtL26mwbDSgHg3RR_cj_gARxJEY&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Tyler State Park Hike",
+      "date": "2026-12-30",
+      "time": "10:00 AM",
+      "dateText": "Wednesday, December 30, 2026 | 10:00 AM",
+      "dateISO": "2026-12-30T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Dave Hoke"
+      ],
+      "location": "Richboro, PA",
+      "online": false,
+      "distanceMi": 63.5,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne0z2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bGSnYAM&d=%2Fa%2FVX0000042X5d%2FynPoGIGJHE68tg31dOdL.Ae2FHAXLgbA9wNsMY3s0ec&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -433,7 +433,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NEJR2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011p03RYAQ&d=%2Fa%2FVX000003xOCf%2FHjlNrgagcysVP_kRRoHRAA2OGeOasRv9k.DQFZSARCE&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Ward Pound Ridge: Last of '26  4.2 or 8 miles (Moderate)",
@@ -774,7 +774,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Dave Hoke"
       ],
@@ -1118,28 +1118,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Appalachian Trail--Katellan to Smith Gap",
-      "date": "2027-01-03",
-      "time": "9:30 AM",
-      "dateText": "Sunday, January 3, 2027 | 9:30 AM",
-      "dateISO": "2027-01-03T09:30:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Greg Bernet"
-      ],
-      "location": "Wind Gap, PA",
-      "online": false,
-      "distanceMi": 72.2,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnnR2AS",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014p2d2YAA&d=%2Fa%2FVX0000042udJ%2FeNu_wOtzfRSBu5T00ULVxGQZvqheEfmhENYz9EUywLI&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
       "title": "Neversink, A Nine ish Mile Hike",
       "date": "2027-01-03",
       "time": "9:30 AM",
@@ -1159,6 +1137,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXif2AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000013ucEsYAI&d=%2Fa%2FVX0000041DQj%2FtcOGpESg5yegzAfMeqQfgvWnyVO9o8B2XJC0b1sdWaQ&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Appalachian Trail--Katellan to Smith Gap",
+      "date": "2027-01-03",
+      "time": "9:30 AM",
+      "dateText": "Sunday, January 3, 2027 | 9:30 AM",
+      "dateISO": "2027-01-03T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Greg Bernet"
+      ],
+      "location": "Wind Gap, PA",
+      "online": false,
+      "distanceMi": 72.2,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnnR2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014p2d2YAA&d=%2Fa%2FVX0000042udJ%2FeNu_wOtzfRSBu5T00ULVxGQZvqheEfmhENYz9EUywLI&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1346,7 +1346,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "William Belben"
       ],
@@ -2402,7 +2402,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Full",
       "leaders": [
         "Trish Johnston"
       ],
@@ -3689,6 +3689,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NZkT2AW",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "20s/ 30s Hike: Sourland Mountain Preserve 5.8 mile",
+      "date": "2027-01-23",
+      "time": "10:00 AM",
+      "dateText": "Saturday, January 23, 2027 | 10:00 AM",
+      "dateISO": "2027-01-23T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Patricia Woodruff"
+      ],
+      "location": "Hillsborough Township, NJ",
+      "online": false,
+      "distanceMi": 43,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NpE92AK",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014tg0bYAA&d=%2Fa%2FVX00000434ft%2FGa8P9zeir7GvbiJJHegumjmW6AxnaPa_QJxTJJfIZ7I&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
