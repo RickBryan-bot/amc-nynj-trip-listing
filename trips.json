@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T19:26:53.966Z",
+  "fetchedAt": "2026-12-30T01:02:20.047Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,118 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 331,
+  "count": 339,
   "trips": [
-    {
-      "title": "Kakiat to Pine Meadow Lake Hike 9 miles (Strenuous)",
-      "date": "2026-12-29",
-      "time": "8:45 AM",
-      "dateText": "Tuesday, December 29, 2026 | 8:45 AM",
-      "dateISO": "2026-12-29T08:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Anastasia Tavarez"
-      ],
-      "location": "Montebello, NY",
-      "online": false,
-      "distanceMi": 27.2,
-      "chapter": "0015000001Sg064AAB",
-      "chapterName": "New York–North Jersey",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nmhh2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014m4w9YAA&d=%2Fa%2FVX0000042pVZ%2FklSw42dul4pvlVIpXyFiPMdLYdkylGd3EeCU2yDt_4w&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
-      "title": "Valley Forge Tuesday Morning Hike",
-      "date": "2026-12-29",
-      "time": "9:30 AM",
-      "dateText": "Tuesday, December 29, 2026 | 9:30 AM",
-      "dateISO": "2026-12-29T09:30:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "David Kenosian"
-      ],
-      "location": "King of Prussia, PA",
-      "online": false,
-      "distanceMi": 90.4,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NXab2AG",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
-      "title": "Rocky Neck State Park, East Lyme  (B3C, Moderate)",
-      "date": "2026-12-29",
-      "time": "9:45 AM",
-      "dateText": "Tuesday, December 29, 2026 | 9:45 AM",
-      "dateISO": "2026-12-29T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "June Powell"
-      ],
-      "location": "East Lyme, CT",
-      "online": false,
-      "distanceMi": 97.9,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NX4L2AW",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
-      "title": "SEM Tuesday Winter Hiking Blue Hills Conditioning Series - Hike #2",
-      "date": "2026-12-29",
-      "time": "9:45 AM",
-      "dateText": "Tuesday, December 29, 2026 | 9:45 AM",
-      "dateISO": "2026-12-29T09:45:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Waitlist",
-      "leaders": [
-        "Paul Brookes"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.3,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQR32AO",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000136OAMYA2&d=%2Fa%2FVX000003zgLZ%2FxxrJcUWUCATV6R77iMOVkGwVbyddNv4k.hZxHZQbKac&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
-    {
-      "title": "SEM Tuesday Regular Winter Hiking Series in the Blue Hills #2",
-      "date": "2026-12-29",
-      "time": "10:00 AM",
-      "dateText": "Tuesday, December 29, 2026 | 10:00 AM",
-      "dateISO": "2026-12-29T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "William Belben"
-      ],
-      "location": "Milton, MA",
-      "online": false,
-      "distanceMi": 179.7,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQ7h2AG",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": false
-    },
     {
       "title": "New Year's at Craftsbury!",
       "date": "2026-12-30",
@@ -235,7 +125,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne4D2AS",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Winter Trail Trace the Blue Hills - W4TT",
@@ -260,6 +150,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Tyler State Park Hike",
+      "date": "2026-12-30",
+      "time": "10:00 AM",
+      "dateText": "Wednesday, December 30, 2026 | 10:00 AM",
+      "dateISO": "2026-12-30T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Full",
+      "leaders": [
+        "Dave Hoke"
+      ],
+      "location": "Richboro, PA",
+      "online": false,
+      "distanceMi": 63.5,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne0z2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bGSnYAM&d=%2Fa%2FVX0000042X5d%2FynPoGIGJHE68tg31dOdL.Ae2FHAXLgbA9wNsMY3s0ec&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Milford to Frenchtown",
       "date": "2026-12-30",
       "time": "10:00 AM",
@@ -279,28 +191,6 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NdGD2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014VaSiYAK&d=%2Fa%2FVX0000042MYP%2Fn8sTgid9bdHnTc2_FtL26mwbDSgHg3RR_cj_gARxJEY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Tyler State Park Hike",
-      "date": "2026-12-30",
-      "time": "10:00 AM",
-      "dateText": "Wednesday, December 30, 2026 | 10:00 AM",
-      "dateISO": "2026-12-30T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Dave Hoke"
-      ],
-      "location": "Richboro, PA",
-      "online": false,
-      "distanceMi": 63.5,
-      "chapter": "0015000001Sg06BAAR",
-      "chapterName": "Delaware Valley",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Ne0z2AC",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014bGSnYAM&d=%2Fa%2FVX0000042X5d%2FynPoGIGJHE68tg31dOdL.Ae2FHAXLgbA9wNsMY3s0ec&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -1588,7 +1478,7 @@
       "activityType": "Backpacking",
       "subType": "Backpacking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "David Mong"
       ],
@@ -1852,7 +1742,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Full",
       "leaders": [
         "Brian Gollub"
       ],
@@ -2218,6 +2108,28 @@
       "openForRegistration": true
     },
     {
+      "title": "Cape Hikes - Monks Park/Little Bay Conservation - Monument Beach, Bourne, MA",
+      "date": "2027-01-10",
+      "time": "12:45 PM",
+      "dateText": "Sunday, January 10, 2027 | 12:45 PM",
+      "dateISO": "2027-01-10T12:45:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Sandra Alisch"
+      ],
+      "location": "Bourne, MA",
+      "online": false,
+      "distanceMi": 185.9,
+      "chapter": "0015000001Sg06DAAR",
+      "chapterName": "Southeastern Massachusetts",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nlld2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014kV9JYAU&d=%2Fa%2FVX0000042n7B%2Fqq5EBJdCxn6lzchyxTkgoYXntpMwKCtkqqYWA3AjYfo&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Beginner Cross Country Ski Trip at Medawisla Lodge with Maine Master Naturalist",
       "date": "2027-01-10",
       "time": "3:00 PM",
@@ -2248,7 +2160,7 @@
       "activityType": "Social",
       "subType": "Meetings",
       "programType": "Volunteer Opportunity",
-      "status": "Full",
+      "status": "Published",
       "leaders": [
         "Adam Berthiaume"
       ],
@@ -2358,7 +2270,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Full",
+      "status": "Waitlist",
       "leaders": [
         "Trish Johnston"
       ],
@@ -2589,6 +2501,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnFZ2A0",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014nZ9tYAE&d=%2Fa%2FVX0000042sEv%2FFFSG0zbbeOg87_ZB55PfCM24VPac88ySK4xdVKmdIhU&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Branford Supply Ponds and Pisgah Brook Preserves",
+      "date": "2027-01-14",
+      "time": "9:30 AM",
+      "dateText": "Thursday, January 14, 2027 | 9:30 AM",
+      "dateISO": "2027-01-14T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Mary Anne Hardy"
+      ],
+      "location": "Branford, CT",
+      "online": false,
+      "distanceMi": 71.2,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Npu52AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014x0kPYAQ&d=%2Fa%2FVX0000043AAD%2FpDo7_ojZlMimSl5wNT0zQzvTQAMloLebyAtpPiyab2I&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -3406,28 +3340,6 @@
       "openForRegistration": true
     },
     {
-      "title": "Machimoodus State Park, East Haddam (Easy)",
-      "date": "2027-01-21",
-      "time": "10:00 AM",
-      "dateText": "Thursday, January 21, 2027 | 10:00 AM",
-      "dateISO": "2027-01-21T10:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Steven Braciak"
-      ],
-      "location": "East Haddam, CT",
-      "online": false,
-      "distanceMi": 93,
-      "chapter": "0015000001Sg05zAAB",
-      "chapterName": "Connecticut",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NX7Z2AW",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
-    },
-    {
       "title": "Hike Case Mountain",
       "date": "2027-01-21",
       "time": "10:00 AM",
@@ -3446,6 +3358,28 @@
       "chapter": "0015000001Sg05zAAB",
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NotB2AS",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Machimoodus State Park, East Haddam (Easy)",
+      "date": "2027-01-21",
+      "time": "10:00 AM",
+      "dateText": "Thursday, January 21, 2027 | 10:00 AM",
+      "dateISO": "2027-01-21T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Steven Braciak"
+      ],
+      "location": "East Haddam, CT",
+      "online": false,
+      "distanceMi": 93,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NX7Z2AW",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
@@ -4173,6 +4107,28 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCG12AO",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
+      "title": "Ragged Mountain winter hike",
+      "date": "2027-01-30",
+      "time": "9:30 AM",
+      "dateText": "Saturday, January 30, 2027 | 9:30 AM",
+      "dateISO": "2027-01-30T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Mary Anne Hardy"
+      ],
+      "location": "Berlin, CT",
+      "online": false,
+      "distanceMi": 85.5,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Npyv2AC",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000135VsAYAU&d=%2Fa%2FVX000003zdfR%2FxHfTmzQlKw1pxsFa8ECEwtrV7P3lj6mFGDLvTREns1E&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -5320,6 +5276,28 @@
       "openForRegistration": true
     },
     {
+      "title": "CT AMC Whitewater BRISTOL, CT Pool Rolling sessions 2027",
+      "date": "2027-02-27",
+      "time": "6:00 PM",
+      "dateText": "Saturday, February 27, 2027 | 6:00 PM",
+      "dateISO": "2027-02-27T18:00:00-05:00",
+      "activityType": "Paddling",
+      "subType": "Whitewater",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Mark Schappert"
+      ],
+      "location": "Bristol, CT",
+      "online": false,
+      "distanceMi": 84.7,
+      "chapter": "0015000001Sg05zAAB",
+      "chapterName": "Connecticut",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NLCr2AO",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012QSgXYAW&d=%2Fa%2FVX000003yOXB%2FUWHCpG8x.q_o.1K0Gj7kiuASZS0KG7mia3yUx.w8z48&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
       "title": "Lodge-to-Lodge Ski in the Maine Woods:  Little Lyford Lodge and Cabins to Gorman Chairback Lodge and Cabins with start and finish at the Winter Parking Lot on the KI Road",
       "date": "2027-02-28",
       "time": "10:00 AM",
@@ -5362,6 +5340,28 @@
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYDJ2A4",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": false
+    },
+    {
+      "title": "Washington Crossing State Park Hike",
+      "date": "2027-03-03",
+      "time": "10:00 AM",
+      "dateText": "Wednesday, March 3, 2027 | 10:00 AM",
+      "dateISO": "2027-03-03T10:00:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "John Rogers"
+      ],
+      "location": "Washington Crossing, PA",
+      "online": false,
+      "distanceMi": 56.8,
+      "chapter": "0015000001Sg06BAAR",
+      "chapterName": "Delaware Valley",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NpkP2AS",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014wLVvYAM&d=%2Fa%2FVX00000438wP%2FjvAq5NqakzcEPpkCxvwZeh5Dp.1wLO31LTle865R2Lg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
     },
     {
       "title": "Winter Women's Weekend at Little Lyford  Lodge",
@@ -5427,6 +5427,28 @@
       "chapterName": "Adventure Travel",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Cm572AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000qTNRYYA4&d=%2Fa%2FVX000003OfLF%2FLAdgEjAK_Ts1PR1k2iSAqG78y9ztLXcV6yMw3zUH4jg&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-03-08",
+      "time": "6:00 PM",
+      "dateText": "Monday, March 8, 2027 | 6:00 PM",
+      "dateISO": "2027-03-08T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqAD2A0",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -5848,6 +5870,28 @@
       "openForRegistration": true
     },
     {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-04-12",
+      "time": "6:00 PM",
+      "dateText": "Monday, April 12, 2027 | 6:00 PM",
+      "dateISO": "2027-04-12T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqBp2AK",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Day Hiking in the Heart of France’s Provence Region (#2721)",
       "date": "2027-04-15",
       "time": "All Day",
@@ -6131,6 +6175,28 @@
       "chapterName": "AMC-wide",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MPNN2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000100sZRYAY&d=%2Fa%2FVX000003snEv%2FJvea5Z14mFVkLN3vEaRKFYBeLYcGRw.h5MnpxyIWRWQ&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-05-10",
+      "time": "6:00 PM",
+      "dateText": "Monday, May 10, 2027 | 6:00 PM",
+      "dateISO": "2027-05-10T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqDR2A0",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -6442,6 +6508,28 @@
       "openForRegistration": true
     },
     {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-06-14",
+      "time": "6:00 PM",
+      "dateText": "Monday, June 14, 2027 | 6:00 PM",
+      "dateISO": "2027-06-14T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqF32AK",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Hiking Spain’s Costa Brava: Camí de Ronda (#2724)",
       "date": "2027-06-16",
       "time": "5:00 PM",
@@ -6662,6 +6750,28 @@
       "openForRegistration": true
     },
     {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-07-12",
+      "time": "6:00 PM",
+      "dateText": "Monday, July 12, 2027 | 6:00 PM",
+      "dateISO": "2027-07-12T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqGf2AK",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Hiking the Kenai Peninsula of Alaska",
       "date": "2027-07-16",
       "time": "5:00 PM",
@@ -6769,6 +6879,28 @@
       "chapterName": "Connecticut",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NQMD2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000eByjNYAS&d=%2Fa%2FVX000002gL25%2FY_re_jfBzdcEodPynKL0oO1._O5BuawklSCyKWVAB4g&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-08-09",
+      "time": "6:00 PM",
+      "dateText": "Monday, August 9, 2027 | 6:00 PM",
+      "dateISO": "2027-08-09T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqIH2A0",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -6970,6 +7102,28 @@
       "openForRegistration": true
     },
     {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-09-13",
+      "time": "6:00 PM",
+      "dateText": "Monday, September 13, 2027 | 6:00 PM",
+      "dateISO": "2027-09-13T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqJt2AK",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
+      "openForRegistration": true
+    },
+    {
       "title": "Hiking, Kayaking & Culture: The Best of Croatia",
       "date": "2027-09-16",
       "time": "5:00 PM",
@@ -7099,6 +7253,28 @@
       "chapterName": "AMC-wide",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001MPVR2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000100sZRYAY&d=%2Fa%2FVX000003snEv%2FJvea5Z14mFVkLN3vEaRKFYBeLYcGRw.h5MnpxyIWRWQ&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "NH Mountaineering Committee Meeting",
+      "date": "2027-10-11",
+      "time": "6:00 PM",
+      "dateText": "Monday, October 11, 2027 | 6:00 PM",
+      "dateISO": "2027-10-11T18:00:00-05:00",
+      "activityType": "Social",
+      "subType": "Meetings",
+      "programType": "Volunteer Opportunity",
+      "status": "Published",
+      "leaders": [
+        "Adam Berthiaume"
+      ],
+      "location": "",
+      "online": true,
+      "distanceMi": null,
+      "chapter": "0015000001Sg060AAB",
+      "chapterName": "New Hampshire",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NqLV2A0",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
