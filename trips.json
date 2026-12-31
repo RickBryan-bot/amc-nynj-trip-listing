@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:45:45.687Z",
+  "fetchedAt": "2026-12-31T11:46:47.592Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -15,52 +15,8 @@
     "0015000001Sg06EAAR"
   ],
   "source": "https://activities.outdoors.org/s/activity-directory?chapters=0015000001Sg064AAB,0015000001Sg06BAAR,0015000001Sg05zAAB,0015000001Sg05xAAB,0015000001Sg06DAAR,0015000001Sg061AAB,0015000001Sg069AAB,0015000001Sg066AAB,0015000001Sg065AAB,0015000001Sg060AAB,0015000001Sg06EAAR",
-  "count": 346,
+  "count": 343,
   "trips": [
-    {
-      "title": "New Year's at Craftsbury!",
-      "date": "2026-12-30",
-      "time": "All Day",
-      "dateText": "Wednesday, December 30, 2026 | All Day",
-      "dateISO": "2026-12-30T00:00:00-05:00",
-      "activityType": "Skiing",
-      "subType": "Cross Country",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Dia Prantis"
-      ],
-      "location": "Craftsbury, VT",
-      "online": false,
-      "distanceMi": 282.5,
-      "chapter": "0015000001Sg06DAAR",
-      "chapterName": "Southeastern Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001HfSn2AK",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000vOaXmYAK&d=%2Fa%2FVX000003eVrN%2Fo6yT9bM84QniGT.xyzjFo7wCuctrJKH39HTyvTnhC8g&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Young Family New Years in Carrabassett Valley / Sugarloaf",
-      "date": "2026-12-30",
-      "time": "3:00 PM",
-      "dateText": "Wednesday, December 30, 2026 | 3:00 PM",
-      "dateISO": "2026-12-30T15:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Full",
-      "leaders": [
-        "Leah Salloway"
-      ],
-      "location": "Carrabassett Valley, ME",
-      "online": false,
-      "distanceMi": 351.7,
-      "chapter": "0015000001Sg061AAB",
-      "chapterName": "Boston",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX0000014CRp2AM",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000iSfzpYAC&d=%2Fa%2FVX000002xhEH%2F5S658CJXkGMjdOhOcIgaUHrr8SHN.15h.S3rUf5YwEg&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
-    },
     {
       "title": "Western MA 20s/30s Gear Library Purchase",
       "date": "2026-12-31",
@@ -158,7 +114,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Waitlist",
+      "status": "Published",
       "leaders": [
         "Annemarie McKee"
       ],
@@ -191,28 +147,6 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NZJ32AO",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000147UMjYAM&d=%2Fa%2FVX0000041fBh%2FRxQ_JMx9AOHt2y.P1RBK6JrzDu0lKWDNEsxP_LC.y7o&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Western MA 20s/30s and 30s/40s WhatsApp Group",
-      "date": "2027-01-01",
-      "time": "All Day",
-      "dateText": "Friday, January 1, 2027",
-      "dateISO": "2027-01-01T00:00:00-05:00",
-      "activityType": "Social",
-      "subType": "Local Socials",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Roseanna Lacas"
-      ],
-      "location": "",
-      "online": true,
-      "distanceMi": null,
-      "chapter": "0015000001Sg05xAAB",
-      "chapterName": "Western Massachusetts",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UUN000001NHkL2AW",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000NDX92YAH&d=%2Fa%2FUN000006ONT3%2F0_qzN47_UMG8nZKrbSi50yElp.KN.eDjLQ.hX9WGtHQ&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -444,7 +378,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Local Walks",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Sid Wax"
       ],
@@ -961,6 +895,28 @@
       "chapterName": "Delaware Valley",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NnnR2AS",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000014p2d2YAA&d=%2Fa%2FVX0000042udJ%2FeNu_wOtzfRSBu5T00ULVxGQZvqheEfmhENYz9EUywLI&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Begin Your Hiking Year on a sunny January 3",
+      "date": "2027-01-03",
+      "time": "9:30 AM",
+      "dateText": "Sunday, January 3, 2027 | 9:30 AM",
+      "dateISO": "2027-01-03T09:30:00-05:00",
+      "activityType": "Hiking, Local Walks, & Trail Running",
+      "subType": "Hiking",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Marguerite Peg Barratt"
+      ],
+      "location": "McLean, VA",
+      "online": false,
+      "distanceMi": 212.8,
+      "chapter": "0015000001Sg06EAAR",
+      "chapterName": "Potomac",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nq292AC",
+      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
@@ -3535,7 +3491,7 @@
       "chapterName": "Southeastern Massachusetts",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001Nqzp2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068UN00000eTBSfYAO&d=%2Fa%2FUN000009FxvR%2FLZxjv9PssYpGcgUm2zZrJU4_g65fDtvt.RIDx06mI58&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "[BCMC] GYM NIGHT @CRG STONEHAM",
@@ -4137,28 +4093,6 @@
       "time": "10:00 AM",
       "dateText": "Friday, January 29, 2027 | 10:00 AM",
       "dateISO": "2027-01-29T10:00:00-05:00",
-      "activityType": "Skiing",
-      "subType": "Cross Country",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Charles Arsenault"
-      ],
-      "location": "Beaver Cove, ME",
-      "online": false,
-      "distanceMi": 401,
-      "chapter": "0015000001Sg069AAB",
-      "chapterName": "Worcester",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCkf2AG",
-      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011iLCXYA2&d=%2Fa%2FVX000003xFNt%2F2PeZ3SQjQCgmaNH5OIBYkwTCSoZZy5CCf_FXUJO6i8w&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Winter Lodge-to-Lodge Trip in Maine Wilderness",
-      "date": "2027-01-29",
-      "time": "10:00 AM",
-      "dateText": "Friday, January 29, 2027 | 10:00 AM",
-      "dateISO": "2027-01-29T10:00:00-05:00",
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
@@ -4173,6 +4107,28 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001LTb72AG",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011Aww5YAC&d=%2Fa%2FVX000003wKJB%2FunRxjuHuU6apc9QDBmJysuH_AaEwMK5jpb0o69Hx4Yk&oid=00D50000000cBTwEAM",
+      "openForRegistration": true
+    },
+    {
+      "title": "Winter Lodge-to-Lodge Trip in Maine Wilderness",
+      "date": "2027-01-29",
+      "time": "10:00 AM",
+      "dateText": "Friday, January 29, 2027 | 10:00 AM",
+      "dateISO": "2027-01-29T10:00:00-05:00",
+      "activityType": "Skiing",
+      "subType": "Cross Country",
+      "programType": "Volunteer Led",
+      "status": "Published",
+      "leaders": [
+        "Charles Arsenault"
+      ],
+      "location": "Beaver Cove, ME",
+      "online": false,
+      "distanceMi": 401,
+      "chapter": "0015000001Sg069AAB",
+      "chapterName": "Worcester",
+      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NCkf2AG",
+      "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000011iLCXYA2&d=%2Fa%2FVX000003xFNt%2F2PeZ3SQjQCgmaNH5OIBYkwTCSoZZy5CCf_FXUJO6i8w&oid=00D50000000cBTwEAM",
       "openForRegistration": true
     },
     {
@@ -5075,28 +5031,6 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NLWD2A4",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX000012YGwjYAG&d=%2Fa%2FVX000003ydzF%2F3iRPihuKOGeiWq5y5WKcFRDWibKiDxMizt5mkypbbkY&oid=00D50000000cBTwEAM",
-      "openForRegistration": true
-    },
-    {
-      "title": "Explore Your Inner Winter Hiker: Wachusett Mountain (Track I)",
-      "date": "2027-02-20",
-      "time": "9:00 AM",
-      "dateText": "Saturday, February 20, 2027 | 9:00 AM",
-      "dateISO": "2027-02-20T09:00:00-05:00",
-      "activityType": "Hiking, Local Walks, & Trail Running",
-      "subType": "Hiking",
-      "programType": "Volunteer Led",
-      "status": "Published",
-      "leaders": [
-        "Joseph Ciras"
-      ],
-      "location": "Westminster, MA",
-      "online": false,
-      "distanceMi": 160,
-      "chapter": "0015000001Sg069AAB",
-      "chapterName": "Worcester",
-      "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NJfh2AG",
-      "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
       "openForRegistration": true
     },
     {
