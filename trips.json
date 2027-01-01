@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T01:03:06.395Z",
+  "fetchedAt": "2027-01-01T12:00:29.002Z",
   "chapter": "0015000001Sg064AAB",
   "chapters": [
     "0015000001Sg064AAB",
@@ -180,7 +180,7 @@
       "activityType": "Hiking, Local Walks, & Trail Running",
       "subType": "Hiking",
       "programType": "Volunteer Led",
-      "status": "Published",
+      "status": "Waitlist",
       "leaders": [
         "Robin Doyle"
       ],
@@ -389,7 +389,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NiZF2A0",
       "image": "https://activities.outdoors.org/resource/1745325135000/OC_DefaultActivityImage",
-      "openForRegistration": true
+      "openForRegistration": false
     },
     {
       "title": "Raccoon Ridge 5.5 mile out and back",
@@ -3073,7 +3073,7 @@
       "chapterName": "Boston",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NYbV2AW",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000143XxZYAU&d=%2Fa%2FVX0000041Tti%2Fo635cwSHQ2r5_jNsULbN9IHjsulq33pJ3UUYZ1JBBRM&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Fit for Free Fonthill Castle Doylestown Hike",
@@ -5185,7 +5185,7 @@
       "chapterName": "Worcester",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001NrW52AK",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX0000154LosYAE&d=%2Fa%2FVX0000043RpN%2Fccffv5SgbFRLhdvfxxLN6MIjGwHOqJ65QLOkwlQqR9c&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Boston Whitewater Kayaking Pool Rolling Instructional 2027",
@@ -6197,7 +6197,7 @@
       "chapterName": "New York–North Jersey",
       "url": "https://activities.outdoors.org/s/oc-activity/a5UVX000001N4wn2AC",
       "image": "https://outdoors.my.salesforce.com/sfc/dist/version/renditionDownload?rendition=THUMB720BY480&versionId=068VX00000e79xNYAQ&d=%2Fa%2FVX000002g8o1%2FEACVe_ZNP8vthLPnAEcdAB6DNy7Uzi.vvSScyuf0BZY&oid=00D50000000cBTwEAM",
-      "openForRegistration": false
+      "openForRegistration": true
     },
     {
       "title": "Escape to the \"Little Canada\" of West Virginia 2027",
